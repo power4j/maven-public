@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~  Copyright 2021 ChenJun (power4j@outlook.com & https://github.com/John-Chan)
+  ~
+  ~  Licensed under the GNU LESSER GENERAL PUBLIC LICENSE 3.0;
+  ~  you may not use this file except in compliance with the License.
+  ~  You may obtain a copy of the License at
+  ~  <p>
+  ~  http://www.gnu.org/licenses/lgpl.html
+  ~  <p>
+  ~  Unless required by applicable law or agreed to in writing, software
+  ~  distributed under the License is distributed on an "AS IS" BASIS,
+  ~  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~  See the License for the specific language governing permissions and
+  ~  limitations under the License.
+  -->
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.power4j.fist4</groupId>
+    <artifactId>fist-cloud-gateway</artifactId>
+    <version>4.0.0-rc4</version>
+  </parent>
+  <artifactId>fist-cloud-gateway-security-reactive</artifactId>
+  <name>fist-cloud-gateway-security-reactive</name>
+  <description>网关鉴权插件(Reactive)</description>
+  <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-cloud/fist-cloud-gateway/fist-cloud-gateway-security-reactive</url>
+  <licenses>
+    <license>
+      <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+      <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>ChenJun</name>
+      <email>powe4j@outlook.com</email>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:git://github.com/power4j/fckit.git/fist-kit-dependencies/fist-kit-build/fist-kit-cloud/fist-cloud-gateway/fist-cloud-gateway-security-reactive</connection>
+    <developerConnection>scm:git:https://github.com/power4j/fckit.git/fist-kit-dependencies/fist-kit-build/fist-kit-cloud/fist-cloud-gateway/fist-cloud-gateway-security-reactive</developerConnection>
+    <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-cloud/fist-cloud-gateway/fist-cloud-gateway-security-reactive</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>com.power4j.fist4</groupId>
+      <artifactId>fist-boot-web-app</artifactId>
+      <version>4.0.0-rc4</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.power4j.fist4</groupId>
+      <artifactId>fist-boot-security</artifactId>
+      <version>4.0.0-rc4</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.power4j.fist4</groupId>
+      <artifactId>fist-gateway-auth-core</artifactId>
+      <version>4.0.0-rc4</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.power4j.fist4</groupId>
+      <artifactId>fist-boot-data</artifactId>
+      <version>4.0.0-rc4</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.nimbusds</groupId>
+      <artifactId>oauth2-oidc-sdk</artifactId>
+      <version>11.39</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.security</groupId>
+      <artifactId>spring-security-oauth2-resource-server</artifactId>
+      <version>7.2.0</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.security</groupId>
+      <artifactId>spring-security-oauth2-jose</artifactId>
+      <version>7.2.0</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.cloud</groupId>
+      <artifactId>spring-cloud-starter-loadbalancer</artifactId>
+      <version>5.1.0</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.github.ben-manes.caffeine</groupId>
+      <artifactId>caffeine</artifactId>
+      <version>3.3.1</version>
+      <scope>compile</scope>
+      <optional>true</optional>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.security</groupId>
+      <artifactId>spring-security-config</artifactId>
+      <version>7.2.0</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springdoc</groupId>
+      <artifactId>springdoc-openapi-starter-webflux-api</artifactId>
+      <version>3.2.1</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-webflux</artifactId>
+      <version>4.2.0</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.cloud</groupId>
+      <artifactId>spring-cloud-starter</artifactId>
+      <version>5.1.0</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.cloud</groupId>
+      <artifactId>spring-cloud-starter-gateway-server-webflux</artifactId>
+      <version>5.1.0</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-configuration-processor</artifactId>
+      <version>4.2.0</version>
+      <scope>compile</scope>
+      <optional>true</optional>
+    </dependency>
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <version>1.18.48</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+</project>

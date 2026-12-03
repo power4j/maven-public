@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom serialNumber="urn:uuid:28bcb1cf-c4dd-32a5-bf90-7e8b385c8259" version="1" xmlns="http://cyclonedx.org/schema/bom/1.6">
+  <metadata>
+    <lifecycles>
+      <lifecycle>
+        <phase>build</phase>
+      </lifecycle>
+    </lifecycles>
+    <tools>
+      <components>
+        <component type="library">
+          <author>OWASP Foundation</author>
+          <group>org.cyclonedx</group>
+          <name>cyclonedx-maven-plugin</name>
+          <version>2.9.3</version>
+          <description>CycloneDX Maven plugin</description>
+          <hashes>
+            <hash alg="MD5">e7c87ab327b65b23c681fc9dc8bb620b</hash>
+            <hash alg="SHA-1">fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260</hash>
+            <hash alg="SHA-256">c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293</hash>
+            <hash alg="SHA-512">ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb</hash>
+            <hash alg="SHA-384">3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003</hash>
+            <hash alg="SHA3-384">470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9</hash>
+            <hash alg="SHA3-256">900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c</hash>
+            <hash alg="SHA3-512">5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876</hash>
+          </hashes>
+        </component>
+      </components>
+    </tools>
+    <component type="library" bom-ref="pkg:maven/com.power4j.fist4/fist-logback@4.0.0-rc4?type=jar">
+      <group>com.power4j.fist4</group>
+      <name>fist-logback</name>
+      <version>4.0.0-rc4</version>
+      <description>Fist Kit Build</description>
+      <licenses>
+        <license>
+          <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+          <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.power4j.fist4/fist-logback@4.0.0-rc4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-logback</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-logback</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <properties>
+      <property name="maven.goal">makeBom</property>
+      <property name="maven.scopes">compile,provided,runtime</property>
+      <property name="cdx:reproducible">enabled</property>
+    </properties>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar">
+      <group>org.jspecify</group>
+      <name>jspecify</name>
+      <version>1.0.1</version>
+      <description>An artifact of well-named and well-specified annotations to power static analysis checks</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">d4fe1ea4d953b66fcb1d6043c22bffcf</hash>
+        <hash alg="SHA-1">3d60fd98eb8ade73004f4195c37b6317e02cf3d7</hash>
+        <hash alg="SHA-256">070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66</hash>
+        <hash alg="SHA-512">8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711</hash>
+        <hash alg="SHA-384">f7c6aea402675ed6d9286e6107d4bf6c2d1f757f9fce4c74807cbd43d426569324cf4c7faed28dc777e90ddb3a63db68</hash>
+        <hash alg="SHA3-384">d462ead4749cc7b404b1699aedf472664e9bb38db769f2ec78a6457d2d080602f673af8b3114724dd92ee2262f464c41</hash>
+        <hash alg="SHA3-256">f9392a7b674c37a7617d7e5ab4a6197c235c0a036244eaf550291d6756c0f1c9</hash>
+        <hash alg="SHA3-512">3154b4940937103d74b77eede7abc7034168dc986284ef00ab4e4d5b537ed6370c6856787ae50711e62906b3011243c9a656b659ddd025c1e6b828c44b980855</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.jspecify/jspecify@1.0.1?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://jspecify.dev/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/jspecify/jspecify/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/ch.qos.logback/logback-classic@1.6.6?type=jar">
+      <publisher>QOS.ch</publisher>
+      <group>ch.qos.logback</group>
+      <name>logback-classic</name>
+      <version>1.6.6</version>
+      <description>logback-classic module</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">941d01daaa95a16a83bc820d898d64ef</hash>
+        <hash alg="SHA-1">f15ab9bd8e49bc9ee3a0a8f12396721b5c064a40</hash>
+        <hash alg="SHA-256">5230217ccba7a9d31dda1dd878e5606037a7972282c7d3f8eac1efa80e9463d9</hash>
+        <hash alg="SHA-512">a654accd23f66eb6644a436b442382ae7851c6241f7987bd42ef723c11c43a61ba6b0ee3986bcce24acf7801854247c43c5907aa1a2d732d264aa7c000dfb20b</hash>
+        <hash alg="SHA-384">0df87f31a168cc00fdae52df33c1c5f0f61ca9d96d793442f263ccf5ddcf37c8830e23ae1b42747cd78c8cb6447f7083</hash>
+        <hash alg="SHA3-384">ac967e25e21d5d44549edd2d83b3550a80474b0a231e18ae09c812fd624f08dbd5bc4aefe1fe5c0aa3d7515fe4645478</hash>
+        <hash alg="SHA3-256">2403abaafea4788907dd05523166f5812da4e953086c3a618f4f7821a74e5924</hash>
+        <hash alg="SHA3-512">abf0e75415dbf48e190fa524abf7433c98f76ff610e834f69421521f13755e449e8e66b1cf733141dfbd49e128d5c6c9221356a63fe413e8de1f79b6e6a8cd79</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>EPL-2.0</id>
+          <url>https://www.eclipse.org/legal/epl-2.0</url>
+        </license>
+        <license>
+          <id>LGPL-2.1-only</id>
+          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/ch.qos.logback/logback-classic@1.6.6?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://logback.qos.ch/logback-classic</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/qos-ch/logback/logback-classic</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/ch.qos.logback/logback-core@1.6.6?type=jar">
+      <publisher>QOS.ch</publisher>
+      <group>ch.qos.logback</group>
+      <name>logback-core</name>
+      <version>1.6.6</version>
+      <description>logback-core module</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">f7ec6aaaa743718862ea211338203d2a</hash>
+        <hash alg="SHA-1">c0e91a311875ae18be99cc74c2a0218d15391184</hash>
+        <hash alg="SHA-256">5458415d5d58a97ab670632f9b2bdac2d6f7e0e11455b45dd4e64e90d12670ab</hash>
+        <hash alg="SHA-512">777fcc92035e4edf3ff95a29206a35a813838896abb269d85cc99caddf1c47fdbfabf16b8018578a38fcbce8c01754373ec17b1ccdfd412d035e6275c69d9448</hash>
+        <hash alg="SHA-384">ab129b17cf1225ba9a9515d51be1430777a88db9cb9522194308c9e707ff47f76a0f1026d021cfdae11fea80b30d6840</hash>
+        <hash alg="SHA3-384">a6666664f46f2e9de1ad0d14a33097afbf96efc07f113590399ed90cd42c960066df662e03a7c3eace30c0da3323c43a</hash>
+        <hash alg="SHA3-256">2e7ac987d5df684f77942adfbd6bf15c6eaf6b98ccb8dd587a9a0cadfb376731</hash>
+        <hash alg="SHA3-512">8ddd3c3106862085d5285221673d8f542f790e653203d3ebed6bc808febb57e6b6abee33f02bd7682fd43a213deae8f08f2a4935aedb965bb29c7f4fa262515b</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>EPL-2.0</id>
+          <url>https://www.eclipse.org/legal/epl-2.0</url>
+        </license>
+        <license>
+          <id>LGPL-2.1-only</id>
+          <url>https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/ch.qos.logback/logback-core@1.6.6?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://logback.qos.ch/logback-core</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/qos-ch/logback/logback-core</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar">
+      <publisher>QOS.ch</publisher>
+      <group>org.slf4j</group>
+      <name>slf4j-api</name>
+      <version>2.0.20</version>
+      <description>The slf4j API</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">a7a6798aa78b29152479f89565f57446</hash>
+        <hash alg="SHA-1">7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6</hash>
+        <hash alg="SHA-256">7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439</hash>
+        <hash alg="SHA-512">6abf6218c2558a0059f35cecc24db3ef1552dbccdfb8f32d6c9d1d8b11fd545405e04e79673219d19e17b99ca6a2a3da7d92006bcaedaa15646bf07737115d17</hash>
+        <hash alg="SHA-384">26e4fcbbda8d1037d722e04af82efacf58e28ab93b002921eadb426387c61031d80c9574f45f6a42b423b550424b9323</hash>
+        <hash alg="SHA3-384">2fbe14046e3b0ffc759d8fd91cccd6913174de77085e294a10375fc453427c040b4a0b4c3d003cc1cee8263013513f31</hash>
+        <hash alg="SHA3-256">3514a97b9dbec95fe329f277628bc4b2c542c5ec33727aa781d590d5dcfad3d9</hash>
+        <hash alg="SHA3-512">0dcb60d4abbe2b2474585b0512d3c83c993e79872dfb49ae1880468cb875898e1eeb71d05e7537ad057f8ca666007aa85c0f51d4e272432cd30e320c0710908e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+          <url>https://opensource.org/license/mit/</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://www.slf4j.org</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar">
+      <publisher>VMware, Inc.</publisher>
+      <group>org.springframework.boot</group>
+      <name>spring-boot-configuration-processor</name>
+      <version>4.2.0</version>
+      <description>Spring Boot Configuration Annotation Processor</description>
+      <scope>optional</scope>
+      <hashes>
+        <hash alg="MD5">66b4a7b84636833af9cdac8cec406423</hash>
+        <hash alg="SHA-1">67a406a33e83d3b441b0bdf2e126717da092c42e</hash>
+        <hash alg="SHA-256">939409fa37050f6dd871addb21e4664684ee58646d3a1c91a7be5a8b526b1561</hash>
+        <hash alg="SHA-512">3637d79f191803a7a84b99cbddce223182e1a48d00c6870fa8f564f9a3a7bb441d1121565da3aeef2d1ddac01bdfeda62968f7f3cf6d44b99d6d567231dfdb60</hash>
+        <hash alg="SHA-384">20887252253032d23f569d83136752f092d2f7b89302450362f6ffeda1ec1018f349b16de47cd24e01bef9ef6a455169</hash>
+        <hash alg="SHA3-384">eae78f1b542dd6f765e39c60bc63a7ad75544be7454ce7ea08ff801aff64e6ec12cdb06cefac028f292d2c33f8cda1c4</hash>
+        <hash alg="SHA3-256">f9f481cc0dda45bbbb242b67ab4d7574cb7338e467f9fe5bf84560dcb80a8755</hash>
+        <hash alg="SHA3-512">d5f08afc97e5bf8b168d130d857371c0c6642421d36d1a1e2a13514b87081e5e2800acae384c051ad939b29d187cf417eea7dde141d61b9132a73dd6f3dd2ab6</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://spring.io/projects/spring-boot</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-boot/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-boot</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar">
+      <group>org.projectlombok</group>
+      <name>lombok</name>
+      <version>1.18.48</version>
+      <description>Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">1c6eba25072e06dd6dc539c1db0de929</hash>
+        <hash alg="SHA-1">6858f13541bab505384f07053c5a7b539bbfd3e3</hash>
+        <hash alg="SHA-256">85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b</hash>
+        <hash alg="SHA-512">6685b753b9a6eb579676a6844a54d8f41935392dc5feaafed915773179b50f7d564b072840044e7d0926474598c2f157806345f42a52980ec3aa36c92b713619</hash>
+        <hash alg="SHA-384">efeb3263f857c45f350b26ce3643bd8ba94782be373b0b49a7ee3d9d94dfc4c055b888723ed906af166692a2fc1237df</hash>
+        <hash alg="SHA3-384">5e5a70aabc33265a8e38218f7f5e0429a895dc2613452c7e7fb5e994b19ae42ad1da91213759bb9f7769ca29c91cddeb</hash>
+        <hash alg="SHA3-256">bd14df36bc3aef79c973b96df8e09070fffdae8877f533bf257b7881ce4fb4dd</hash>
+        <hash alg="SHA3-512">166c68c38bcbdd90f7fe56e6573a32de394fafdd19fb3888378fe31d9ae815511977ec8191066694eb134bfba538138fd03d782255f5d2bd522a5e549b8d5f02</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.projectlombok/lombok@1.18.48?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://projectlombok.org</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/projectlombok/lombok/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>http://github.com/projectlombok/lombok</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:maven/com.power4j.fist4/fist-logback@4.0.0-rc4?type=jar">
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+      <dependency ref="pkg:maven/ch.qos.logback/logback-classic@1.6.6?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+      <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+    <dependency ref="pkg:maven/ch.qos.logback/logback-classic@1.6.6?type=jar">
+      <dependency ref="pkg:maven/ch.qos.logback/logback-core@1.6.6?type=jar"/>
+      <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/ch.qos.logback/logback-core@1.6.6?type=jar"/>
+    <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"/>
+    <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+    <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+  </dependencies>
+</bom>

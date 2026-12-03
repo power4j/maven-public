@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom serialNumber="urn:uuid:35aff9b0-3092-3906-8730-01dd99e49fa9" version="1" xmlns="http://cyclonedx.org/schema/bom/1.6">
+  <metadata>
+    <lifecycles>
+      <lifecycle>
+        <phase>build</phase>
+      </lifecycle>
+    </lifecycles>
+    <tools>
+      <components>
+        <component type="library">
+          <author>OWASP Foundation</author>
+          <group>org.cyclonedx</group>
+          <name>cyclonedx-maven-plugin</name>
+          <version>2.9.3</version>
+          <description>CycloneDX Maven plugin</description>
+          <hashes>
+            <hash alg="MD5">e7c87ab327b65b23c681fc9dc8bb620b</hash>
+            <hash alg="SHA-1">fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260</hash>
+            <hash alg="SHA-256">c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293</hash>
+            <hash alg="SHA-512">ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb</hash>
+            <hash alg="SHA-384">3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003</hash>
+            <hash alg="SHA3-384">470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9</hash>
+            <hash alg="SHA3-256">900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c</hash>
+            <hash alg="SHA3-512">5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876</hash>
+          </hashes>
+        </component>
+      </components>
+    </tools>
+    <component type="library" bom-ref="pkg:maven/com.power4j.fist4/fist-kit-api@4.0.0-rc4?type=jar">
+      <group>com.power4j.fist4</group>
+      <name>fist-kit-api</name>
+      <version>4.0.0-rc4</version>
+      <description>Fist Kit Build</description>
+      <licenses>
+        <license>
+          <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+          <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.power4j.fist4/fist-kit-api@4.0.0-rc4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-kit-api</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-kit-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <properties>
+      <property name="maven.goal">makeBom</property>
+      <property name="maven.scopes">compile,provided,runtime</property>
+      <property name="cdx:reproducible">enabled</property>
+    </properties>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>org.apache.commons</group>
+      <name>commons-lang3</name>
+      <version>3.21.0</version>
+      <description>Apache Commons Lang is a package of Java utility classes for the Java lang packages,
+  classes that could be considered standard to justify their existence in java.lang.
+
+  The code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17, 21, and 25.
+  See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml
+
+  Please ensure your build environment is up-to-date and kindly report any build issues.
+
+  Starting with Commons Lang 3.9, we target Java 8 and use those features.
+
+  For advice on upgrading from 2.x to 3.x, see https://commons.apache.org/lang/article3_0.html</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">74a94a62f74cf1566767a085b3b9c758</hash>
+        <hash alg="SHA-1">7bad013a5acee0a078d75fc352a906baa57acb74</hash>
+        <hash alg="SHA-256">a2af247ec4db6eb8947e18e23e0433e4871a7c5d0a40e1f92e46ede54ae1defe</hash>
+        <hash alg="SHA-512">839bd4a0e63a82334c46f7acad520dac56900c8c4ea3e663811c1e8863de416df2bb8ff334c407caf6cb6d20fb892c6c730d7f271bd59c5c973611ed2f890b37</hash>
+        <hash alg="SHA-384">39615b3093cf020161bcdfa6813d0d608892b6a69b6e7d413bc27a9b8c2e4500cb4d0a64f1b2ffd9d0c3b9f611687872</hash>
+        <hash alg="SHA3-384">54b8b1d35b30254d17751cd0ea42fd51cb8d6511c9aa761b76752396af67e14b16bce998aa8d31da9faa7846ee9cd478</hash>
+        <hash alg="SHA3-256">d4c089ab0bf23ff52bfb24f2bb9e2cb629b66efcd43fa263fe4ae5affcbc567f</hash>
+        <hash alg="SHA3-512">8bf09495990791415be6bbb9f72f2f3f40f4517b2b56501329e8c5ca716381c1858ea75a734b86346b37d8f5a7697f3361c204f3affe3f8fee656ee68a72480f</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://commons.apache.org/proper/commons-lang/</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/apache/commons-lang/actions</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://issues.apache.org/jira/browse/LANG</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/commons-user/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://gitbox.apache.org/repos/asf/commons-lang.git</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.google.guava/guava@33.8.0-jre?type=jar">
+      <group>com.google.guava</group>
+      <name>guava</name>
+      <version>33.8.0-jre</version>
+      <description>Guava is a suite of core and expanded libraries that include
+    utility classes, Google's collections, I/O classes, and
+    much more.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">6cab07839b624bf0a3de7338c9bafcee</hash>
+        <hash alg="SHA-1">bb3b79346325315062192205fa6636dd5873151f</hash>
+        <hash alg="SHA-256">97b79ec3f2c0a6313a0c2df51ce1abdf8907e6531803467b81efcaaf99b35161</hash>
+        <hash alg="SHA-512">ef92dc2efc21f7e6a453ca3a905e25853e1fc375a5ec51b375815f55ea72248a062534a8961d756ea1de7d95f1b8d0eca5a2dc32aeaebea6f0c808e00c476c82</hash>
+        <hash alg="SHA-384">fc47fdce7bd427580a31f350aa93fa3b4e35701f121af072159fd9fab3c3d1f978905e070bf268ff5aeff8a0d684633a</hash>
+        <hash alg="SHA3-384">ebee6b14c5914076220b507469f8a5a106c0ce6799f4384ba38e5b700af11df3f46a2fc8f0eecf2c5647f138f22ba95b</hash>
+        <hash alg="SHA3-256">06a4042eb73c404e68e84706d79a0178b6fb50346f8008397055193a493bf256</hash>
+        <hash alg="SHA3-512">ac4a6c0ac067e73cf118611f45e646bc220b8b6edf04b5759bb8b5d2b5540196886d82f06261cc6c5e2e7f29f841f9c4e2d04ee4e6d6b34dd10974d11e2aa831</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.google.guava/guava@33.8.0-jre?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/google/guava</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/google/guava/actions</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/google/guava/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/google/guava/guava</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.google.guava/failureaccess@1.0.3?type=jar">
+      <group>com.google.guava</group>
+      <name>failureaccess</name>
+      <version>1.0.3</version>
+      <description>Contains
+    com.google.common.util.concurrent.internal.InternalFutureFailureAccess and
+    InternalFutures. Most users will never need to use this artifact. Its
+    classes are conceptually a part of Guava, but they're in this separate
+    artifact so that Android libraries can use them without pulling in all of
+    Guava (just as they can use ListenableFuture by depending on the
+    listenablefuture artifact).</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">29a782e90f6b37218b18bb880d2a8f4a</hash>
+        <hash alg="SHA-1">aeaffd00d57023a2c947393ed251f0354f0985fc</hash>
+        <hash alg="SHA-256">cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb</hash>
+        <hash alg="SHA-512">72be228e7805da5623e42bf024ded7d9147023c66b22f4dbd04ac6898201af46ee82e1f92ea51eb0595f1b49151c4b8ecb862653d4906c17609c42544ee97abf</hash>
+        <hash alg="SHA-384">9dd1a2a08efda311604992d3e7cee64873bc8c64de3b423b1b3a3dcc1f7f0810bb03901fbfe39a5f835accb0646f4ad8</hash>
+        <hash alg="SHA3-384">ffd67766c165ee77e96824e06de2c19864a6e61f785b2085eb825f308f173d71f2555559d90d910f33f3367378ace0e3</hash>
+        <hash alg="SHA3-256">08a77b528a72ca412b36e4004692705ebfd75cfb4897c88632d367d08a34b09f</hash>
+        <hash alg="SHA3-512">7cba6c266babbe8272f029eea6e2cbddadee96eb1a16916a6eb2441a55837867ce717385d4388735fd83f2f6555931077c0ebda011a1ee9a37ac38c8c0c43a65</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.google.guava/failureaccess@1.0.3?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/google/guava/failureaccess</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/google/guava/actions</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/google/guava/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/google/guava/failureaccess</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar">
+      <group>com.google.guava</group>
+      <name>listenablefuture</name>
+      <version>9999.0-empty-to-avoid-conflict-with-guava</version>
+      <description>An empty artifact that Guava depends on to signal that it is providing
+    ListenableFuture -- but is also available in a second "version" that
+    contains com.google.common.util.concurrent.ListenableFuture class, without
+    any other Guava classes. The idea is:
+
+    - If users want only ListenableFuture, they depend on listenablefuture-1.0.
+
+    - If users want all of Guava, they depend on guava, which, as of Guava
+    27.0, depends on
+    listenablefuture-9999.0-empty-to-avoid-conflict-with-guava. The 9999.0-...
+    version number is enough for some build systems (notably, Gradle) to select
+    that empty artifact over the "real" listenablefuture-1.0 -- avoiding a
+    conflict with the copy of ListenableFuture in guava itself. If users are
+    using an older version of Guava or a build system other than Gradle, they
+    may see class conflicts. If so, they can solve them by manually excluding
+    the listenablefuture artifact or manually forcing their build systems to
+    use 9999.0-....</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">d094c22570d65e132c19cea5d352e381</hash>
+        <hash alg="SHA-1">b421526c5f297295adef1c886e5246c39d4ac629</hash>
+        <hash alg="SHA-256">b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99</hash>
+        <hash alg="SHA-512">c5987a979174cbacae2e78b319f080420cc71bcdbcf7893745731eeb93c23ed13bff8d4599441f373f3a246023d33df03e882de3015ee932a74a774afdd0782f</hash>
+        <hash alg="SHA-384">caff9b74079f95832ca7f6029346b34b606051cc8c5a4389fac263511d277ada0c55f28b0d43011055b268c6eb7184d5</hash>
+        <hash alg="SHA3-384">e939f08df0545847ea0d3e4b04a114b08499ad069ba8ec9461d1779f87a56e0c37273630a0f4c14e78c348d3ac7eb97f</hash>
+        <hash alg="SHA3-256">1f0a8b1177773b3a8ace839df5eed63cbf56b24a38714898a6e4ed065c42559f</hash>
+        <hash alg="SHA3-512">6b495ecc2a18b17365cb08d124a0da47f04bcdde81927b5245edf3edd8e498c3c3fb92ce6a4127f660bac851bb1d3e4510e5c20d03be47ce99dc296d360db285</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/google/guava/listenablefuture</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://travis-ci.org/google/guava</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/google/guava/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/google/guava/listenablefuture</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.google.errorprone/error_prone_annotations@2.52.0?type=jar">
+      <publisher>Google LLC</publisher>
+      <group>com.google.errorprone</group>
+      <name>error_prone_annotations</name>
+      <version>2.52.0</version>
+      <description>Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">cf0439bb26f5593a79ae144c3068fb3f</hash>
+        <hash alg="SHA-1">83177bbb5db5bfe120666ae93fdaf44625ad7a7d</hash>
+        <hash alg="SHA-256">24822b246a2da324006fc5a1c940b1d2cf9cd716e530155c39fea695d5ab01c4</hash>
+        <hash alg="SHA-512">43b7708a96b064d86eb41d52370152bd76dc090ec1e010cc1ef9e8f17280cc9116c228c4de2e3d02c3302b1e01e8fded6fcaf2e2c79e8c2131d5b9dd59c342e3</hash>
+        <hash alg="SHA-384">c4ceb32d69f2efeb9de7a449dafd717ff142f2fa90211d4fe72d2432d925db383e2587443ce98143da59cbc32633d9f4</hash>
+        <hash alg="SHA3-384">1eb974e66e8d2385af077abc30b8ddd71b712876929caecdcb7d47bcd13d159762cd5f39d4beb5d920ad44e3af698e9c</hash>
+        <hash alg="SHA3-256">d7345c75e7c7b2af03a9f62fc432427ebed75f101e1a8f95289ca3f12019a8b4</hash>
+        <hash alg="SHA3-512">8b16f76b03cdc7512b56b67bde5ce9b5afa7c3b2d85635c761055eee3e91736bec100123d935343d8e0dc563bd97087bcd9760bb9fd627f2846bd11f10cb19bb</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.google.errorprone/error_prone_annotations@2.52.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://errorprone.info/error_prone_annotations</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/google/error-prone/error_prone_annotations</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.google.j2objc/j2objc-annotations@3.1?type=jar">
+      <group>com.google.j2objc</group>
+      <name>j2objc-annotations</name>
+      <version>3.1</version>
+      <description>A set of annotations that provide additional information to the J2ObjC
+    translator to modify the result of translation.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">abe8bd3abff622b9a8b15c3a737aa741</hash>
+        <hash alg="SHA-1">a892ca9507839bbdb900d64310ac98256cab992f</hash>
+        <hash alg="SHA-256">84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b</hash>
+        <hash alg="SHA-512">34ee5aad57b0b507e89c897306f73043f80fa0eb02b453e54d9052feb0808a0d2ed835d888946211921d2bf733780b19ff636479ce19b9f48814ba6008733ce1</hash>
+        <hash alg="SHA-384">7b760a346a586d6a3fa4477807e2f02f091e61898fc9a6ff449e43c55b6465fbbc17720663183c84c41d4d8814085e51</hash>
+        <hash alg="SHA3-384">a2166c1c08f947c0e60aa7c9167602942e7bac37ba45863d34c0132a1f352e7807a382588d350b93bdbbbbe315a3573f</hash>
+        <hash alg="SHA3-256">3d4d3b8bfd2ad13351a53610aa4bf1c5a69d2bde4272c281003120ed9bcddb8c</hash>
+        <hash alg="SHA3-512">0a574b379a3f8022f0b88252c87d0e6b6cfa434fdb981efd1b24387025a962d7ac4e90161e8bd048df142bf52f4fc41e4a0c1d45e4eeb872c5954aad552988e9</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.google.j2objc/j2objc-annotations@3.1?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/google/j2objc/</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="vcs">
+          <url>http://github.com/google/j2objc</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar">
+      <group>org.jspecify</group>
+      <name>jspecify</name>
+      <version>1.0.1</version>
+      <description>An artifact of well-named and well-specified annotations to power static analysis checks</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">d4fe1ea4d953b66fcb1d6043c22bffcf</hash>
+        <hash alg="SHA-1">3d60fd98eb8ade73004f4195c37b6317e02cf3d7</hash>
+        <hash alg="SHA-256">070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66</hash>
+        <hash alg="SHA-512">8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711</hash>
+        <hash alg="SHA-384">f7c6aea402675ed6d9286e6107d4bf6c2d1f757f9fce4c74807cbd43d426569324cf4c7faed28dc777e90ddb3a63db68</hash>
+        <hash alg="SHA3-384">d462ead4749cc7b404b1699aedf472664e9bb38db769f2ec78a6457d2d080602f673af8b3114724dd92ee2262f464c41</hash>
+        <hash alg="SHA3-256">f9392a7b674c37a7617d7e5ab4a6197c235c0a036244eaf550291d6756c0f1c9</hash>
+        <hash alg="SHA3-512">3154b4940937103d74b77eede7abc7034168dc986284ef00ab4e4d5b537ed6370c6856787ae50711e62906b3011243c9a656b659ddd025c1e6b828c44b980855</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.jspecify/jspecify@1.0.1?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://jspecify.dev/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/jspecify/jspecify/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar">
+      <publisher>VMware, Inc.</publisher>
+      <group>org.springframework.boot</group>
+      <name>spring-boot-configuration-processor</name>
+      <version>4.2.0</version>
+      <description>Spring Boot Configuration Annotation Processor</description>
+      <scope>optional</scope>
+      <hashes>
+        <hash alg="MD5">66b4a7b84636833af9cdac8cec406423</hash>
+        <hash alg="SHA-1">67a406a33e83d3b441b0bdf2e126717da092c42e</hash>
+        <hash alg="SHA-256">939409fa37050f6dd871addb21e4664684ee58646d3a1c91a7be5a8b526b1561</hash>
+        <hash alg="SHA-512">3637d79f191803a7a84b99cbddce223182e1a48d00c6870fa8f564f9a3a7bb441d1121565da3aeef2d1ddac01bdfeda62968f7f3cf6d44b99d6d567231dfdb60</hash>
+        <hash alg="SHA-384">20887252253032d23f569d83136752f092d2f7b89302450362f6ffeda1ec1018f349b16de47cd24e01bef9ef6a455169</hash>
+        <hash alg="SHA3-384">eae78f1b542dd6f765e39c60bc63a7ad75544be7454ce7ea08ff801aff64e6ec12cdb06cefac028f292d2c33f8cda1c4</hash>
+        <hash alg="SHA3-256">f9f481cc0dda45bbbb242b67ab4d7574cb7338e467f9fe5bf84560dcb80a8755</hash>
+        <hash alg="SHA3-512">d5f08afc97e5bf8b168d130d857371c0c6642421d36d1a1e2a13514b87081e5e2800acae384c051ad939b29d187cf417eea7dde141d61b9132a73dd6f3dd2ab6</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://spring.io/projects/spring-boot</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-boot/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-boot</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar">
+      <group>org.projectlombok</group>
+      <name>lombok</name>
+      <version>1.18.48</version>
+      <description>Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">1c6eba25072e06dd6dc539c1db0de929</hash>
+        <hash alg="SHA-1">6858f13541bab505384f07053c5a7b539bbfd3e3</hash>
+        <hash alg="SHA-256">85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b</hash>
+        <hash alg="SHA-512">6685b753b9a6eb579676a6844a54d8f41935392dc5feaafed915773179b50f7d564b072840044e7d0926474598c2f157806345f42a52980ec3aa36c92b713619</hash>
+        <hash alg="SHA-384">efeb3263f857c45f350b26ce3643bd8ba94782be373b0b49a7ee3d9d94dfc4c055b888723ed906af166692a2fc1237df</hash>
+        <hash alg="SHA3-384">5e5a70aabc33265a8e38218f7f5e0429a895dc2613452c7e7fb5e994b19ae42ad1da91213759bb9f7769ca29c91cddeb</hash>
+        <hash alg="SHA3-256">bd14df36bc3aef79c973b96df8e09070fffdae8877f533bf257b7881ce4fb4dd</hash>
+        <hash alg="SHA3-512">166c68c38bcbdd90f7fe56e6573a32de394fafdd19fb3888378fe31d9ae815511977ec8191066694eb134bfba538138fd03d782255f5d2bd522a5e549b8d5f02</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.projectlombok/lombok@1.18.48?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://projectlombok.org</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/projectlombok/lombok/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>http://github.com/projectlombok/lombok</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:maven/com.power4j.fist4/fist-kit-api@4.0.0-rc4?type=jar">
+      <dependency ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar"/>
+      <dependency ref="pkg:maven/com.google.guava/guava@33.8.0-jre?type=jar"/>
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+      <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar"/>
+    <dependency ref="pkg:maven/com.google.guava/guava@33.8.0-jre?type=jar">
+      <dependency ref="pkg:maven/com.google.guava/failureaccess@1.0.3?type=jar"/>
+      <dependency ref="pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar"/>
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+      <dependency ref="pkg:maven/com.google.errorprone/error_prone_annotations@2.52.0?type=jar"/>
+      <dependency ref="pkg:maven/com.google.j2objc/j2objc-annotations@3.1?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/com.google.guava/failureaccess@1.0.3?type=jar"/>
+    <dependency ref="pkg:maven/com.google.guava/listenablefuture@9999.0-empty-to-avoid-conflict-with-guava?type=jar"/>
+    <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+    <dependency ref="pkg:maven/com.google.errorprone/error_prone_annotations@2.52.0?type=jar"/>
+    <dependency ref="pkg:maven/com.google.j2objc/j2objc-annotations@3.1?type=jar"/>
+    <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+    <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+  </dependencies>
+</bom>

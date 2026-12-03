@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom serialNumber="urn:uuid:a2b52d8a-a933-358a-b350-7faf3581c595" version="1" xmlns="http://cyclonedx.org/schema/bom/1.6">
+  <metadata>
+    <lifecycles>
+      <lifecycle>
+        <phase>build</phase>
+      </lifecycle>
+    </lifecycles>
+    <tools>
+      <components>
+        <component type="library">
+          <author>OWASP Foundation</author>
+          <group>org.cyclonedx</group>
+          <name>cyclonedx-maven-plugin</name>
+          <version>2.9.3</version>
+          <description>CycloneDX Maven plugin</description>
+          <hashes>
+            <hash alg="MD5">e7c87ab327b65b23c681fc9dc8bb620b</hash>
+            <hash alg="SHA-1">fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260</hash>
+            <hash alg="SHA-256">c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293</hash>
+            <hash alg="SHA-512">ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb</hash>
+            <hash alg="SHA-384">3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003</hash>
+            <hash alg="SHA3-384">470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9</hash>
+            <hash alg="SHA3-256">900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c</hash>
+            <hash alg="SHA3-512">5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876</hash>
+          </hashes>
+        </component>
+      </components>
+    </tools>
+    <component type="library" bom-ref="pkg:maven/com.power4j.fist4/fist-jasypt-core@4.0.0-rc4?type=jar">
+      <group>com.power4j.fist4</group>
+      <name>fist-jasypt-core</name>
+      <version>4.0.0-rc4</version>
+      <description>Fist Kit Build</description>
+      <licenses>
+        <license>
+          <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+          <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.power4j.fist4/fist-jasypt-core@4.0.0-rc4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-jasypt/fist-jasypt-core</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-jasypt/fist-jasypt-core</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <properties>
+      <property name="maven.goal">makeBom</property>
+      <property name="maven.scopes">compile,provided,runtime</property>
+      <property name="cdx:reproducible">enabled</property>
+    </properties>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar">
+      <group>org.jspecify</group>
+      <name>jspecify</name>
+      <version>1.0.1</version>
+      <description>An artifact of well-named and well-specified annotations to power static analysis checks</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">d4fe1ea4d953b66fcb1d6043c22bffcf</hash>
+        <hash alg="SHA-1">3d60fd98eb8ade73004f4195c37b6317e02cf3d7</hash>
+        <hash alg="SHA-256">070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66</hash>
+        <hash alg="SHA-512">8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711</hash>
+        <hash alg="SHA-384">f7c6aea402675ed6d9286e6107d4bf6c2d1f757f9fce4c74807cbd43d426569324cf4c7faed28dc777e90ddb3a63db68</hash>
+        <hash alg="SHA3-384">d462ead4749cc7b404b1699aedf472664e9bb38db769f2ec78a6457d2d080602f673af8b3114724dd92ee2262f464c41</hash>
+        <hash alg="SHA3-256">f9392a7b674c37a7617d7e5ab4a6197c235c0a036244eaf550291d6756c0f1c9</hash>
+        <hash alg="SHA3-512">3154b4940937103d74b77eede7abc7034168dc986284ef00ab4e4d5b537ed6370c6856787ae50711e62906b3011243c9a656b659ddd025c1e6b828c44b980855</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.jspecify/jspecify@1.0.1?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://jspecify.dev/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/jspecify/jspecify/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.power4j.tile/tile-crypto@1.8.3?type=jar">
+      <group>com.power4j.tile</group>
+      <name>tile-crypto</name>
+      <version>1.8.3</version>
+      <description>Crypto utils</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">58844d3e40a83d732a5b271bd9bae0a9</hash>
+        <hash alg="SHA-1">d1b577ab3140150230eef8b3af7d8aa578bed7f6</hash>
+        <hash alg="SHA-256">2467ce832fd50131ba38027df68ca7682a80e4e3800df5e87728cc82394f13cb</hash>
+        <hash alg="SHA-512">ff59030afd3b27cb307429a0b27181facba302c9fb1bc4a1748d4e7ff4469d15f1ca82f793877ae512a345a431105458e3014e288296338990a91679d1c60972</hash>
+        <hash alg="SHA-384">4e890f3c1737364499f21bff1ff9d5fdd873b8fa35dc237b90044c979aaf944cf141b5317d10d5c5beebd4d87fc014b4</hash>
+        <hash alg="SHA3-384">257ccc950e440ecc471eff0c9c582e6591ff9037de66f81ae9c90bc9014efb51d573226a69553e10611045b47e9b7ec3</hash>
+        <hash alg="SHA3-256">a7ce7cf111d096d2bd2760eb36799488f3859a535d51331d4cc32be222a269c7</hash>
+        <hash alg="SHA3-512">d7ca67a45bca38285447e9be8f4e26f67e9dac82c110c942878aec0af86806d29684150a1bf08f0405da626906f6b692652cf1de4afc702579645f094a478026</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.power4j.tile/tile-crypto@1.8.3?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/power4j/tile/tile-dependencies/tile-build/tile-crypto</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/power4j/tile/tile-dependencies/tile-build/tile-crypto</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>org.apache.commons</group>
+      <name>commons-lang3</name>
+      <version>3.21.0</version>
+      <description>Apache Commons Lang is a package of Java utility classes for the Java lang packages,
+  classes that could be considered standard to justify their existence in java.lang.
+
+  The code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17, 21, and 25.
+  See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml
+
+  Please ensure your build environment is up-to-date and kindly report any build issues.
+
+  Starting with Commons Lang 3.9, we target Java 8 and use those features.
+
+  For advice on upgrading from 2.x to 3.x, see https://commons.apache.org/lang/article3_0.html</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">74a94a62f74cf1566767a085b3b9c758</hash>
+        <hash alg="SHA-1">7bad013a5acee0a078d75fc352a906baa57acb74</hash>
+        <hash alg="SHA-256">a2af247ec4db6eb8947e18e23e0433e4871a7c5d0a40e1f92e46ede54ae1defe</hash>
+        <hash alg="SHA-512">839bd4a0e63a82334c46f7acad520dac56900c8c4ea3e663811c1e8863de416df2bb8ff334c407caf6cb6d20fb892c6c730d7f271bd59c5c973611ed2f890b37</hash>
+        <hash alg="SHA-384">39615b3093cf020161bcdfa6813d0d608892b6a69b6e7d413bc27a9b8c2e4500cb4d0a64f1b2ffd9d0c3b9f611687872</hash>
+        <hash alg="SHA3-384">54b8b1d35b30254d17751cd0ea42fd51cb8d6511c9aa761b76752396af67e14b16bce998aa8d31da9faa7846ee9cd478</hash>
+        <hash alg="SHA3-256">d4c089ab0bf23ff52bfb24f2bb9e2cb629b66efcd43fa263fe4ae5affcbc567f</hash>
+        <hash alg="SHA3-512">8bf09495990791415be6bbb9f72f2f3f40f4517b2b56501329e8c5ca716381c1858ea75a734b86346b37d8f5a7697f3361c204f3affe3f8fee656ee68a72480f</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://commons.apache.org/proper/commons-lang/</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/apache/commons-lang/actions</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://issues.apache.org/jira/browse/LANG</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/commons-user/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://gitbox.apache.org/repos/asf/commons-lang.git</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/commons-codec/commons-codec@1.22.1?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>commons-codec</group>
+      <name>commons-codec</name>
+      <version>1.22.1</version>
+      <description>The Apache Commons Codec component contains encoders and decoders for
+     formats such as Base16, Base32, Base64, digest, and Hexadecimal. In addition to these
+     widely used encoders and decoders, the codec package also maintains a
+     collection of phonetic encoding utilities.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">7bfd10447817907ffd7f14fbc6493940</hash>
+        <hash alg="SHA-1">da09bcdb330deef7cfee70f30c6889fda70d5ebf</hash>
+        <hash alg="SHA-256">78a5d732fbd715e2d10bd7150d2f8030bae57267f8aacc5c88f642cb6c2e5d3f</hash>
+        <hash alg="SHA-512">1e2023b6e7715339a309226c94635db77fd3d8d7f6fc1048e0138dc4b4ff27540e1e1ff2238a41b94029a9497b2935af6e8b05eeeed69b76600c2f4eed3e36ed</hash>
+        <hash alg="SHA-384">29f01c913caa51660ff4a8623255f819961ee63b20b125a1c3e5f061b4a75864c1a349420f6d314009b4cf12524aecfb</hash>
+        <hash alg="SHA3-384">de7a0317378663055c9a2f80d30bc543549924e994a27c683ee1ff405587395d00b13d277dd39ceb09fa64a9f110d09e</hash>
+        <hash alg="SHA3-256">70d7c377536c088c88d043b4f3297cb58ea9bd7d8374514f16060ca62977253e</hash>
+        <hash alg="SHA3-512">7885692a52215d8ea620afc25b22719c835d9079265592a9b790e4c13b1cd5cbb023eb9cf39a304e463cf280dd7931ca966528c9bb14b58c400018699c058ec7</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/commons-codec/commons-codec@1.22.1?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://commons.apache.org/proper/commons-codec/</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/apache/commons-codec/actions</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://issues.apache.org/jira/browse/CODEC</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/commons-user/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/apache/commons-codec</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.bouncycastle/bcprov-jdk18on@1.87?type=jar">
+      <group>org.bouncycastle</group>
+      <name>bcprov-jdk18on</name>
+      <version>1.87</version>
+      <description>The Bouncy Castle Crypto package is a Java implementation of cryptographic algorithms. This jar contains the  JCA/JCE provider and low-level API for the BC Java version 1.87 for Java 1.8 and later.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">a92e20542c707afd3274a229bbee3e23</hash>
+        <hash alg="SHA-1">3cf2bbc1280a743fd3d4d7d556883c13e5d28be5</hash>
+        <hash alg="SHA-256">12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa</hash>
+        <hash alg="SHA-512">fec4187f2d152ec10dcbb6928407bfa6dacea393d716bd024cbed907251d181e4eeda389501792435d6b5dac13a468b2f230c2fac80dd6382b9c0a6e4d85ff71</hash>
+        <hash alg="SHA-384">15c760de2553442f7ffadb8ce11d588322591d944ce4aa564b5585032c951b0e3184873842df9be6740930bae86e31a5</hash>
+        <hash alg="SHA3-384">c6f023a95268fa9092d201b8225e7c2c8934f18d44d5eb13daa9d780215bcf4eaf46e5fafabc5b0e7554e34689641421</hash>
+        <hash alg="SHA3-256">8c05defb10b3b6f03127fef3b45f1553b75d57a26e43910cc9dd10a3d20f9d08</hash>
+        <hash alg="SHA3-512">775a7cad19e9792b4b9553e665f8f1d7540acec39984162406219d6b2dccf9272ef871f6c068cf46dfcc462383c3810b10e49bda087b7344e17eab4bbecdedc8</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <name>Bouncy Castle Licence</name>
+          <url>https://www.bouncycastle.org/licence.html</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.bouncycastle/bcprov-jdk18on@1.87?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://www.bouncycastle.org/download/bouncy-castle-java/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/bcgit/bc-java/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/bcgit/bc-java</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar">
+      <publisher>VMware, Inc.</publisher>
+      <group>org.springframework.boot</group>
+      <name>spring-boot-configuration-processor</name>
+      <version>4.2.0</version>
+      <description>Spring Boot Configuration Annotation Processor</description>
+      <scope>optional</scope>
+      <hashes>
+        <hash alg="MD5">66b4a7b84636833af9cdac8cec406423</hash>
+        <hash alg="SHA-1">67a406a33e83d3b441b0bdf2e126717da092c42e</hash>
+        <hash alg="SHA-256">939409fa37050f6dd871addb21e4664684ee58646d3a1c91a7be5a8b526b1561</hash>
+        <hash alg="SHA-512">3637d79f191803a7a84b99cbddce223182e1a48d00c6870fa8f564f9a3a7bb441d1121565da3aeef2d1ddac01bdfeda62968f7f3cf6d44b99d6d567231dfdb60</hash>
+        <hash alg="SHA-384">20887252253032d23f569d83136752f092d2f7b89302450362f6ffeda1ec1018f349b16de47cd24e01bef9ef6a455169</hash>
+        <hash alg="SHA3-384">eae78f1b542dd6f765e39c60bc63a7ad75544be7454ce7ea08ff801aff64e6ec12cdb06cefac028f292d2c33f8cda1c4</hash>
+        <hash alg="SHA3-256">f9f481cc0dda45bbbb242b67ab4d7574cb7338e467f9fe5bf84560dcb80a8755</hash>
+        <hash alg="SHA3-512">d5f08afc97e5bf8b168d130d857371c0c6642421d36d1a1e2a13514b87081e5e2800acae384c051ad939b29d187cf417eea7dde141d61b9132a73dd6f3dd2ab6</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://spring.io/projects/spring-boot</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-boot/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-boot</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar">
+      <group>org.projectlombok</group>
+      <name>lombok</name>
+      <version>1.18.48</version>
+      <description>Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">1c6eba25072e06dd6dc539c1db0de929</hash>
+        <hash alg="SHA-1">6858f13541bab505384f07053c5a7b539bbfd3e3</hash>
+        <hash alg="SHA-256">85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b</hash>
+        <hash alg="SHA-512">6685b753b9a6eb579676a6844a54d8f41935392dc5feaafed915773179b50f7d564b072840044e7d0926474598c2f157806345f42a52980ec3aa36c92b713619</hash>
+        <hash alg="SHA-384">efeb3263f857c45f350b26ce3643bd8ba94782be373b0b49a7ee3d9d94dfc4c055b888723ed906af166692a2fc1237df</hash>
+        <hash alg="SHA3-384">5e5a70aabc33265a8e38218f7f5e0429a895dc2613452c7e7fb5e994b19ae42ad1da91213759bb9f7769ca29c91cddeb</hash>
+        <hash alg="SHA3-256">bd14df36bc3aef79c973b96df8e09070fffdae8877f533bf257b7881ce4fb4dd</hash>
+        <hash alg="SHA3-512">166c68c38bcbdd90f7fe56e6573a32de394fafdd19fb3888378fe31d9ae815511977ec8191066694eb134bfba538138fd03d782255f5d2bd522a5e549b8d5f02</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.projectlombok/lombok@1.18.48?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://projectlombok.org</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/projectlombok/lombok/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>http://github.com/projectlombok/lombok</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:maven/com.power4j.fist4/fist-jasypt-core@4.0.0-rc4?type=jar">
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+      <dependency ref="pkg:maven/com.power4j.tile/tile-crypto@1.8.3?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+      <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+    <dependency ref="pkg:maven/com.power4j.tile/tile-crypto@1.8.3?type=jar">
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+      <dependency ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar"/>
+      <dependency ref="pkg:maven/commons-codec/commons-codec@1.22.1?type=jar"/>
+      <dependency ref="pkg:maven/org.bouncycastle/bcprov-jdk18on@1.87?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar"/>
+    <dependency ref="pkg:maven/commons-codec/commons-codec@1.22.1?type=jar"/>
+    <dependency ref="pkg:maven/org.bouncycastle/bcprov-jdk18on@1.87?type=jar"/>
+    <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+    <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+  </dependencies>
+</bom>

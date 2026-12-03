@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.power4j.fist4</groupId>
+    <artifactId>fist-kit-infra</artifactId>
+    <version>4.0.0-rc4</version>
+  </parent>
+  <artifactId>fist-jasypt</artifactId>
+  <packaging>pom</packaging>
+  <name>fist-jasypt</name>
+  <description>Fist Kit Build</description>
+  <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-jasypt</url>
+  <licenses>
+    <license>
+      <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+      <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>ChenJun</name>
+      <email>powe4j@outlook.com</email>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:git://github.com/power4j/fckit.git/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-jasypt</connection>
+    <developerConnection>scm:git:https://github.com/power4j/fckit.git/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-jasypt</developerConnection>
+    <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-jasypt</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-configuration-processor</artifactId>
+      <version>4.2.0</version>
+      <scope>compile</scope>
+      <optional>true</optional>
+    </dependency>
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <version>1.18.48</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+</project>

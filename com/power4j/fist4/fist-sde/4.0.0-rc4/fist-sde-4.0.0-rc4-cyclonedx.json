@@ -1,0 +1,250 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.6",
+  "serialNumber" : "urn:uuid:74005282-5649-3b51-8b73-c33f9698a013",
+  "version" : 1,
+  "metadata" : {
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.3",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "e7c87ab327b65b23c681fc9dc8bb620b"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.power4j.fist4/fist-sde@4.0.0-rc4?type=pom",
+      "group" : "com.power4j.fist4",
+      "name" : "fist-sde",
+      "version" : "4.0.0-rc4",
+      "description" : "Fist Kit Build",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "GNU LESSER GENERAL PUBLIC LICENSE",
+            "url" : "https://www.gnu.org/licenses/lgpl-3.0.txt"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.power4j.fist4/fist-sde@4.0.0-rc4?type=pom",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-sde"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-sde"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime"
+      },
+      {
+        "name" : "cdx:reproducible",
+        "value" : "enabled"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+      "publisher" : "VMware, Inc.",
+      "group" : "org.springframework.boot",
+      "name" : "spring-boot-configuration-processor",
+      "version" : "4.2.0",
+      "description" : "Spring Boot Configuration Annotation Processor",
+      "scope" : "optional",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "66b4a7b84636833af9cdac8cec406423"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "67a406a33e83d3b441b0bdf2e126717da092c42e"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "939409fa37050f6dd871addb21e4664684ee58646d3a1c91a7be5a8b526b1561"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "3637d79f191803a7a84b99cbddce223182e1a48d00c6870fa8f564f9a3a7bb441d1121565da3aeef2d1ddac01bdfeda62968f7f3cf6d44b99d6d567231dfdb60"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "20887252253032d23f569d83136752f092d2f7b89302450362f6ffeda1ec1018f349b16de47cd24e01bef9ef6a455169"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "eae78f1b542dd6f765e39c60bc63a7ad75544be7454ce7ea08ff801aff64e6ec12cdb06cefac028f292d2c33f8cda1c4"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f9f481cc0dda45bbbb242b67ab4d7574cb7338e467f9fe5bf84560dcb80a8755"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "d5f08afc97e5bf8b168d130d857371c0c6642421d36d1a1e2a13514b87081e5e2800acae384c051ad939b29d187cf417eea7dde141d61b9132a73dd6f3dd2ab6"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar",
+      "group" : "org.projectlombok",
+      "name" : "lombok",
+      "version" : "1.18.48",
+      "description" : "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "1c6eba25072e06dd6dc539c1db0de929"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "6858f13541bab505384f07053c5a7b539bbfd3e3"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "6685b753b9a6eb579676a6844a54d8f41935392dc5feaafed915773179b50f7d564b072840044e7d0926474598c2f157806345f42a52980ec3aa36c92b713619"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "efeb3263f857c45f350b26ce3643bd8ba94782be373b0b49a7ee3d9d94dfc4c055b888723ed906af166692a2fc1237df"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "5e5a70aabc33265a8e38218f7f5e0429a895dc2613452c7e7fb5e994b19ae42ad1da91213759bb9f7769ca29c91cddeb"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "bd14df36bc3aef79c973b96df8e09070fffdae8877f533bf257b7881ce4fb4dd"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "166c68c38bcbdd90f7fe56e6573a32de394fafdd19fb3888378fe31d9ae815511977ec8191066694eb134bfba538138fd03d782255f5d2bd522a5e549b8d5f02"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://projectlombok.org"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/projectlombok/lombok/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "http://github.com/projectlombok/lombok"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/com.power4j.fist4/fist-sde@4.0.0-rc4?type=pom",
+      "dependsOn" : [
+        "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}

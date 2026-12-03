@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ~  Copyright 2021 ChenJun (power4j@outlook.com & https://github.com/John-Chan)
+  ~
+  ~  Licensed under the GNU LESSER GENERAL PUBLIC LICENSE 3.0;
+  ~  you may not use this file except in compliance with the License.
+  ~  You may obtain a copy of the License at
+  ~  <p>
+  ~  http://www.gnu.org/licenses/lgpl.html
+  ~  <p>
+  ~  Unless required by applicable law or agreed to in writing, software
+  ~  distributed under the License is distributed on an "AS IS" BASIS,
+  ~  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~  See the License for the specific language governing permissions and
+  ~  limitations under the License.
+  -->
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.power4j.fist4</groupId>
+  <artifactId>fist-kit-parent</artifactId>
+  <version>4.0.0-rc4</version>
+  <packaging>pom</packaging>
+  <name>fist-kit-parent</name>
+  <description>Fist Cloud Dependencies</description>
+  <url>https://github.com/power4j/fckit</url>
+  <licenses>
+    <license>
+      <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+      <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>ChenJun</name>
+      <email>powe4j@outlook.com</email>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:git://github.com/power4j/fckit.git</connection>
+    <developerConnection>scm:git:https://github.com/power4j/fckit.git</developerConnection>
+    <url>https://github.com/power4j/fckit</url>
+  </scm>
+  <properties>
+    <spring-boot-admin.version>4.1.5</spring-boot-admin.version>
+    <bucket4j.version>8.23.0</bucket4j.version>
+    <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+    <guava.version>33.8.0-jre</guava.version>
+    <spring-boot.version>4.2.0</spring-boot.version>
+    <flatten-maven-plugin.version>1.10.0</flatten-maven-plugin.version>
+    <spring-cloud.version>2026.0.0</spring-cloud.version>
+    <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
+    <mybatis-spring.version>4.1.0</mybatis-spring.version>
+    <friendly-id.version>1.1.0</friendly-id.version>
+    <mapstruct.version>1.6.3</mapstruct.version>
+    <jspecify.version>1.0.1</jspecify.version>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <spring-security-jwt.version>1.1.1.RELEASE</spring-security-jwt.version>
+    <skipTests>false</skipTests>
+    <dict-mapper.version>0.1.3</dict-mapper.version>
+    <commons-collections4.version>4.6.0</commons-collections4.version>
+    <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
+    <commons-io.version>2.22.0</commons-io.version>
+    <bcprov-18.version>1.87</bcprov-18.version>
+    <jasypt.version>1.9.3</jasypt.version>
+    <maven.compiler.source>17</maven.compiler.source>
+    <okhttp3.version>4.12.1</okhttp3.version>
+    <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
+    <tile.version>1.8.3</tile.version>
+    <mybatis-plus.version>3.5.18.1</mybatis-plus.version>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <junit-pioneer.version>2.3.0</junit-pioneer.version>
+    <coca-kit.version>0.4.1</coca-kit.version>
+    <revision>4.0.0-rc4</revision>
+    <spring-javaformat.plugin.version>0.0.48</spring-javaformat.plugin.version>
+    <git-commit-id-plugin.version>10.0.1</git-commit-id-plugin.version>
+    <maven.compiler.target>17</maven.compiler.target>
+    <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
+    <excel-spring-boot-starter.version>4.0.0</excel-spring-boot-starter.version>
+    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <oauth2-oidc-sdk.version>11.39</oauth2-oidc-sdk.version>
+    <ez-captcha.version>0.1.1</ez-captcha.version>
+    <redisson.version>4.8.0</redisson.version>
+    <springdoc-openapi.version>3.2.1</springdoc-openapi.version>
+    <cyclonedx-maven-plugin.version>2.9.3</cyclonedx-maven-plugin.version>
+    <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
+    <transmittable-thread-local.version>2.14.5</transmittable-thread-local.version>
+    <seancfoley.ipaddress.version>5.6.2</seancfoley.ipaddress.version>
+  </properties>
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <artifactId>maven-enforcer-plugin</artifactId>
+          <version>${maven-enforcer-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <groupId>io.spring.javaformat</groupId>
+          <artifactId>spring-javaformat-maven-plugin</artifactId>
+          <version>${spring-javaformat.plugin.version}</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-source-plugin</artifactId>
+          <version>${maven-source-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <groupId>org.codehaus.mojo</groupId>
+          <artifactId>flatten-maven-plugin</artifactId>
+          <version>${flatten-maven-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <groupId>org.jacoco</groupId>
+          <artifactId>jacoco-maven-plugin</artifactId>
+          <version>${jacoco-maven-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <groupId>io.github.git-commit-id</groupId>
+          <artifactId>git-commit-id-maven-plugin</artifactId>
+          <version>${git-commit-id-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-surefire-plugin</artifactId>
+          <version>${maven-surefire-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-compiler-plugin</artifactId>
+          <version>${maven-compiler-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-dependency-plugin</artifactId>
+          <version>${maven-dependency-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <groupId>org.cyclonedx</groupId>
+          <artifactId>cyclonedx-maven-plugin</artifactId>
+          <version>${cyclonedx-maven-plugin.version}</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+    <plugins>
+      <plugin>
+        <artifactId>maven-enforcer-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>ban-fist-kit-v3</id>
+            <phase>validate</phase>
+            <goals>
+              <goal>enforce</goal>
+            </goals>
+            <configuration>
+              <rules>
+                <bannedDependencies>
+                  <message>Fist Kit v4 cannot use com.power4j.fist3 dependencies.</message>
+                  <excludes>
+                    <exclude>com.power4j.fist3</exclude>
+                  </excludes>
+                  <searchTransitive>true</searchTransitive>
+                </bannedDependencies>
+              </rules>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <configuration>
+          <parameters>true</parameters>
+          <source>${maven.compiler.source}</source>
+          <target>${maven.compiler.target}</target>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

@@ -1,0 +1,532 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.6",
+  "serialNumber" : "urn:uuid:cf4aa9ec-7ba7-38e2-a097-f1784bdf88de",
+  "version" : 1,
+  "metadata" : {
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.3",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "e7c87ab327b65b23c681fc9dc8bb620b"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.power4j.fist4/fist-mybatis-plus@4.0.0-rc4?type=jar",
+      "group" : "com.power4j.fist4",
+      "name" : "fist-mybatis-plus",
+      "version" : "4.0.0-rc4",
+      "description" : "Fist Kit Build",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "GNU LESSER GENERAL PUBLIC LICENSE",
+            "url" : "https://www.gnu.org/licenses/lgpl-3.0.txt"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.power4j.fist4/fist-mybatis-plus@4.0.0-rc4?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-mybatis-plus"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-mybatis-plus"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime"
+      },
+      {
+        "name" : "cdx:reproducible",
+        "value" : "enabled"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+      "group" : "org.jspecify",
+      "name" : "jspecify",
+      "version" : "1.0.1",
+      "description" : "An artifact of well-named and well-specified annotations to power static analysis checks",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "d4fe1ea4d953b66fcb1d6043c22bffcf"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "3d60fd98eb8ade73004f4195c37b6317e02cf3d7"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "f7c6aea402675ed6d9286e6107d4bf6c2d1f757f9fce4c74807cbd43d426569324cf4c7faed28dc777e90ddb3a63db68"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d462ead4749cc7b404b1699aedf472664e9bb38db769f2ec78a6457d2d080602f673af8b3114724dd92ee2262f464c41"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f9392a7b674c37a7617d7e5ab4a6197c235c0a036244eaf550291d6756c0f1c9"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "3154b4940937103d74b77eede7abc7034168dc986284ef00ab4e4d5b537ed6370c6856787ae50711e62906b3011243c9a656b659ddd025c1e6b828c44b980855"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://jspecify.dev/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jspecify/jspecify/"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.baomidou/mybatis-plus-core@3.5.18.1?type=jar",
+      "group" : "com.baomidou",
+      "name" : "mybatis-plus-core",
+      "version" : "3.5.18.1",
+      "description" : "An powerful enhanced toolkit of MyBatis for simplify development",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "670989e8b3a37bd577f0729be5c52d22"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "60a15dcf4b8044502d10557c40ef3476391d6e16"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "705ff1114c45b8e76f7aefaf2a1598609e7f9c607f087e57c465453e25fe0032"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "078df4ee3ee563ea9e8d4bd57f6f607d7368a1556c0ca284cf0f481d13e3950819c95bfa082b92ecb35ba702b6093cd75a68b86bb3122792b4467474491dbe1b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "99417d678ccfee41f50bf844401bc2ebf35d019299f4db46b16cbc2346562b81318d1bc27620f87e57ea6bfc0e3a4705"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a48d2eed9264f4e710a30c72099f5bbcdbcfece7741247b962ca821e52e3aa967b20075b6435a5696274b08887f5969e"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "338f9724e420997aed41ac5f76a411a76b94d9e94b9e36438dba8342291578d1"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "f0f7f06b52db81a3f5edb3da6e2486b16640f0945d02a758351849be3e71c4fec67c85eb1dc784e8249d85146a93d9723fe13ee599efab6895495436fec92b07"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.baomidou/mybatis-plus-core@3.5.18.1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/baomidou/mybatis-plus"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/baomidou/mybatis-plus"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.baomidou/mybatis-plus-annotation@3.5.18.1?type=jar",
+      "group" : "com.baomidou",
+      "name" : "mybatis-plus-annotation",
+      "version" : "3.5.18.1",
+      "description" : "An powerful enhanced toolkit of MyBatis for simplify development",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "e0e2a257e146459163ab1840cef6d314"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "798c059313f584510afd515127887d309ca7c09a"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "b8f47bb2fa2be66a834141a3a0b6632404a040ab70bc9b99d3499e4c5f210d78"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "b50070d560cb0541f230c0c1f8b31a9a543d81cedf9a7ada954a2b82bb141c191011a8198edaad4e4d30002a35a81e1032a08c1e3e2f808805f7183d8710cded"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "a86264362ea9c72a1bf9e85ffa3a47eec900087115c0a10c4dc34dd7042b9f5ea692f93f15b08ccec258119e23583c04"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "fc1aa12884bd37e8c40f60c536050247e968cd962915429fc0096ef60787fd590c8b5686ddeebdfeb488f4f9344638ac"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "ebcf9bdb28f9ac4da0491706bf8232f5e471c3abd017b8cc2489a96f521fb896"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "1f5d6cd12b0fa0ea5f21157f8661aeeec5907ac65748f7ff04eed83641cd8c9d06a4fdf3777a6bd46bf1c0bf930341cac5007f7be30e0e782b63e9027fe5a08b"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.baomidou/mybatis-plus-annotation@3.5.18.1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/baomidou/mybatis-plus"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/baomidou/mybatis-plus"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.mybatis/mybatis@3.5.19?type=jar",
+      "publisher" : "MyBatis.org",
+      "group" : "org.mybatis",
+      "name" : "mybatis",
+      "version" : "3.5.19",
+      "description" : "The MyBatis SQL mapper framework makes it easier to use a relational database with object-oriented applications. MyBatis couples objects with stored procedures or SQL statements using a XML descriptor or annotations. Simplicity is the biggest advantage of the MyBatis data mapper over object relational mapping tools.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "c08c2e37b85829ca613dda4d5dbb6fcc"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "79b20d963e38e66f41431ea49bc22f7cce718142"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "93eea616ae355751bd5fbabb57f0732713fbe79f3196f33c51a0aeeb4255862a"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "2c9537965b3ffdfb68b161bc7d20db2f2dcb0e5b11ca2da1c9e5e7ea68558200ce9fc708101c0879bbfdb90bc4d46a18aad37441d4d960da1b6845cb03e0ade6"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "35c495d01912b8aa3343971b3df5386291cf7d4307528ef7771b15cd94a296ef04265243e00d5d38c144ed3b590c8ae3"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "ccf9821f76302c318f73469410a26798e8a02bf0a88167cd77614aec1f6a6c197375699dc88c53ab3e32823a8f2cd85f"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "376886a67042e04de1291bbefb17255f91239171e2470a7570ef9ccef2bb65cd"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "48b5ed3cc65b7923448e7c29d18432a9154cf4b5e2cf43b7444db1a6cdc86a4afdf5dc8b1f09b61004b82ceef74a94d09bdc66c61dfe9540230e5753eca22ef6"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.mybatis/mybatis@3.5.19?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://www.mybatis.org/mybatis-3/"
+        },
+        {
+          "type" : "build-system",
+          "url" : "https://github.com/mybatis/mybatis-3/actions"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/mybatis/mybatis-3/issues"
+        },
+        {
+          "type" : "mailing-list",
+          "url" : "https://groups.google.com/forum/#!forum/mybatis-dev"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/mybatis/mybatis-3"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+      "publisher" : "VMware, Inc.",
+      "group" : "org.springframework.boot",
+      "name" : "spring-boot-configuration-processor",
+      "version" : "4.2.0",
+      "description" : "Spring Boot Configuration Annotation Processor",
+      "scope" : "optional",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "66b4a7b84636833af9cdac8cec406423"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "67a406a33e83d3b441b0bdf2e126717da092c42e"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "939409fa37050f6dd871addb21e4664684ee58646d3a1c91a7be5a8b526b1561"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "3637d79f191803a7a84b99cbddce223182e1a48d00c6870fa8f564f9a3a7bb441d1121565da3aeef2d1ddac01bdfeda62968f7f3cf6d44b99d6d567231dfdb60"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "20887252253032d23f569d83136752f092d2f7b89302450362f6ffeda1ec1018f349b16de47cd24e01bef9ef6a455169"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "eae78f1b542dd6f765e39c60bc63a7ad75544be7454ce7ea08ff801aff64e6ec12cdb06cefac028f292d2c33f8cda1c4"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f9f481cc0dda45bbbb242b67ab4d7574cb7338e467f9fe5bf84560dcb80a8755"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "d5f08afc97e5bf8b168d130d857371c0c6642421d36d1a1e2a13514b87081e5e2800acae384c051ad939b29d187cf417eea7dde141d61b9132a73dd6f3dd2ab6"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar",
+      "group" : "org.projectlombok",
+      "name" : "lombok",
+      "version" : "1.18.48",
+      "description" : "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "1c6eba25072e06dd6dc539c1db0de929"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "6858f13541bab505384f07053c5a7b539bbfd3e3"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "6685b753b9a6eb579676a6844a54d8f41935392dc5feaafed915773179b50f7d564b072840044e7d0926474598c2f157806345f42a52980ec3aa36c92b713619"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "efeb3263f857c45f350b26ce3643bd8ba94782be373b0b49a7ee3d9d94dfc4c055b888723ed906af166692a2fc1237df"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "5e5a70aabc33265a8e38218f7f5e0429a895dc2613452c7e7fb5e994b19ae42ad1da91213759bb9f7769ca29c91cddeb"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "bd14df36bc3aef79c973b96df8e09070fffdae8877f533bf257b7881ce4fb4dd"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "166c68c38bcbdd90f7fe56e6573a32de394fafdd19fb3888378fe31d9ae815511977ec8191066694eb134bfba538138fd03d782255f5d2bd522a5e549b8d5f02"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://projectlombok.org"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/projectlombok/lombok/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "http://github.com/projectlombok/lombok"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/com.power4j.fist4/fist-mybatis-plus@4.0.0-rc4?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+        "pkg:maven/com.baomidou/mybatis-plus-core@3.5.18.1?type=jar",
+        "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/com.baomidou/mybatis-plus-core@3.5.18.1?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.baomidou/mybatis-plus-annotation@3.5.18.1?type=jar",
+        "pkg:maven/org.mybatis/mybatis@3.5.19?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.baomidou/mybatis-plus-annotation@3.5.18.1?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.mybatis/mybatis@3.5.19?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.projectlombok/lombok@1.18.48?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}

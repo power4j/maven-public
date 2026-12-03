@@ -1,0 +1,1235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom serialNumber="urn:uuid:d5bc68bd-1f02-3ee3-8549-717eacf6c8b0" version="1" xmlns="http://cyclonedx.org/schema/bom/1.6">
+  <metadata>
+    <lifecycles>
+      <lifecycle>
+        <phase>build</phase>
+      </lifecycle>
+    </lifecycles>
+    <tools>
+      <components>
+        <component type="library">
+          <author>OWASP Foundation</author>
+          <group>org.cyclonedx</group>
+          <name>cyclonedx-maven-plugin</name>
+          <version>2.9.3</version>
+          <description>CycloneDX Maven plugin</description>
+          <hashes>
+            <hash alg="MD5">e7c87ab327b65b23c681fc9dc8bb620b</hash>
+            <hash alg="SHA-1">fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260</hash>
+            <hash alg="SHA-256">c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293</hash>
+            <hash alg="SHA-512">ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb</hash>
+            <hash alg="SHA-384">3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003</hash>
+            <hash alg="SHA3-384">470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9</hash>
+            <hash alg="SHA3-256">900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c</hash>
+            <hash alg="SHA3-512">5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876</hash>
+          </hashes>
+        </component>
+      </components>
+    </tools>
+    <component type="library" bom-ref="pkg:maven/com.power4j.fist4/fist-support-spring@4.0.0-rc4?type=jar">
+      <group>com.power4j.fist4</group>
+      <name>fist-support-spring</name>
+      <version>4.0.0-rc4</version>
+      <description>Fist Kit Build</description>
+      <licenses>
+        <license>
+          <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+          <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.power4j.fist4/fist-support-spring@4.0.0-rc4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-support-spring</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-support-spring</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <properties>
+      <property name="maven.goal">makeBom</property>
+      <property name="maven.scopes">compile,provided,runtime</property>
+      <property name="cdx:reproducible">enabled</property>
+    </properties>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar">
+      <publisher>QOS.ch</publisher>
+      <group>org.slf4j</group>
+      <name>slf4j-api</name>
+      <version>2.0.20</version>
+      <description>The slf4j API</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">a7a6798aa78b29152479f89565f57446</hash>
+        <hash alg="SHA-1">7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6</hash>
+        <hash alg="SHA-256">7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439</hash>
+        <hash alg="SHA-512">6abf6218c2558a0059f35cecc24db3ef1552dbccdfb8f32d6c9d1d8b11fd545405e04e79673219d19e17b99ca6a2a3da7d92006bcaedaa15646bf07737115d17</hash>
+        <hash alg="SHA-384">26e4fcbbda8d1037d722e04af82efacf58e28ab93b002921eadb426387c61031d80c9574f45f6a42b423b550424b9323</hash>
+        <hash alg="SHA3-384">2fbe14046e3b0ffc759d8fd91cccd6913174de77085e294a10375fc453427c040b4a0b4c3d003cc1cee8263013513f31</hash>
+        <hash alg="SHA3-256">3514a97b9dbec95fe329f277628bc4b2c542c5ec33727aa781d590d5dcfad3d9</hash>
+        <hash alg="SHA3-512">0dcb60d4abbe2b2474585b0512d3c83c993e79872dfb49ae1880468cb875898e1eeb71d05e7537ad057f8ca666007aa85c0f51d4e272432cd30e320c0710908e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+          <url>https://opensource.org/license/mit/</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://www.slf4j.org</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>org.apache.commons</group>
+      <name>commons-lang3</name>
+      <version>3.21.0</version>
+      <description>Apache Commons Lang is a package of Java utility classes for the Java lang packages,
+  classes that could be considered standard to justify their existence in java.lang.
+
+  The code is tested using the latest revision of the JDK for supported LTS releases: 8, 11, 17, 21, and 25.
+  See https://github.com/apache/commons-lang/blob/master/.github/workflows/maven.yml
+
+  Please ensure your build environment is up-to-date and kindly report any build issues.
+
+  Starting with Commons Lang 3.9, we target Java 8 and use those features.
+
+  For advice on upgrading from 2.x to 3.x, see https://commons.apache.org/lang/article3_0.html</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">74a94a62f74cf1566767a085b3b9c758</hash>
+        <hash alg="SHA-1">7bad013a5acee0a078d75fc352a906baa57acb74</hash>
+        <hash alg="SHA-256">a2af247ec4db6eb8947e18e23e0433e4871a7c5d0a40e1f92e46ede54ae1defe</hash>
+        <hash alg="SHA-512">839bd4a0e63a82334c46f7acad520dac56900c8c4ea3e663811c1e8863de416df2bb8ff334c407caf6cb6d20fb892c6c730d7f271bd59c5c973611ed2f890b37</hash>
+        <hash alg="SHA-384">39615b3093cf020161bcdfa6813d0d608892b6a69b6e7d413bc27a9b8c2e4500cb4d0a64f1b2ffd9d0c3b9f611687872</hash>
+        <hash alg="SHA3-384">54b8b1d35b30254d17751cd0ea42fd51cb8d6511c9aa761b76752396af67e14b16bce998aa8d31da9faa7846ee9cd478</hash>
+        <hash alg="SHA3-256">d4c089ab0bf23ff52bfb24f2bb9e2cb629b66efcd43fa263fe4ae5affcbc567f</hash>
+        <hash alg="SHA3-512">8bf09495990791415be6bbb9f72f2f3f40f4517b2b56501329e8c5ca716381c1858ea75a734b86346b37d8f5a7697f3361c204f3affe3f8fee656ee68a72480f</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://commons.apache.org/proper/commons-lang/</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/apache/commons-lang/actions</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://issues.apache.org/jira/browse/LANG</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/commons-user/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://gitbox.apache.org/repos/asf/commons-lang.git</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar">
+      <group>org.jspecify</group>
+      <name>jspecify</name>
+      <version>1.0.1</version>
+      <description>An artifact of well-named and well-specified annotations to power static analysis checks</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">d4fe1ea4d953b66fcb1d6043c22bffcf</hash>
+        <hash alg="SHA-1">3d60fd98eb8ade73004f4195c37b6317e02cf3d7</hash>
+        <hash alg="SHA-256">070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66</hash>
+        <hash alg="SHA-512">8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711</hash>
+        <hash alg="SHA-384">f7c6aea402675ed6d9286e6107d4bf6c2d1f757f9fce4c74807cbd43d426569324cf4c7faed28dc777e90ddb3a63db68</hash>
+        <hash alg="SHA3-384">d462ead4749cc7b404b1699aedf472664e9bb38db769f2ec78a6457d2d080602f673af8b3114724dd92ee2262f464c41</hash>
+        <hash alg="SHA3-256">f9392a7b674c37a7617d7e5ab4a6197c235c0a036244eaf550291d6756c0f1c9</hash>
+        <hash alg="SHA3-512">3154b4940937103d74b77eede7abc7034168dc986284ef00ab4e4d5b537ed6370c6856787ae50711e62906b3011243c9a656b659ddd025c1e6b828c44b980855</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.jspecify/jspecify@1.0.1?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://jspecify.dev/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/jspecify/jspecify/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/commons-io/commons-io@2.22.0?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>commons-io</group>
+      <name>commons-io</name>
+      <version>2.22.0</version>
+      <description>The Apache Commons IO library contains utility classes, stream implementations, file filters,
+file comparators, endian transformation classes, and much more.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">f91d54bd47c42456b4a5ae62eed85565</hash>
+        <hash alg="SHA-1">5b1e18bc0ad651ed878029d83f88d9c8189fd51e</hash>
+        <hash alg="SHA-256">2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758</hash>
+        <hash alg="SHA-512">fca0b4ae70e531bee74413e0b865981aa8b60a9390f789b63997203dae67be65362e95a0c35b9d4b072fbb0810114783415dd22b92fb42e5594b10992f632bc5</hash>
+        <hash alg="SHA-384">e1fbf3729c4d2d77b036d90234d9e2ed3fe0c2f5379d333a695c1cb0037f63d288c8b62de05022da0f612da65835fee0</hash>
+        <hash alg="SHA3-384">02acc6e7f614d8684e7104a52123573152a2e1b651bc6a5be12d4b58861c757d6c56f51105bb97c92309d126059232ea</hash>
+        <hash alg="SHA3-256">134157813629f4d9b97044602e1fa2f61c14c3be1f641490b3e06ac941ff3315</hash>
+        <hash alg="SHA3-512">47832f3b7abe375f3b0ed169996d9776b2a0007b073ab3f06438dce67be9bda45e8aac84737cc639ada4424b13c7614d8c9fcb23779868f7421414777cc0946a</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/commons-io/commons-io@2.22.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://commons.apache.org/proper/commons-io/</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/apache/commons-io/actions</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://issues.apache.org/jira/browse/IO</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/commons-user/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://gitbox.apache.org/repos/asf?p=commons-io.git/commons-io</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar">
+      <publisher>Spring IO</publisher>
+      <group>org.springframework</group>
+      <name>spring-core</name>
+      <version>7.1.0</version>
+      <description>Spring Core</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">21e4b9f6c38971bb4c40984195d5279a</hash>
+        <hash alg="SHA-1">6afb11683c0a61d7ab6320e9e5cedcd37a9d5735</hash>
+        <hash alg="SHA-256">f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a</hash>
+        <hash alg="SHA-512">69bfba2e6571b2af4c711aa3efd3524a9e7f83d8828bc734bf6954df6a1988e854281a1f44ceb0fb320276929be17a86b8164fd7a0c5d87f16eaba9abec0b504</hash>
+        <hash alg="SHA-384">5e014073a65f8eaffcc53b2ddabcba053a78ad6ef61d313cb42d19966034d809e0268b9315e81e8ff2793204212b3b3c</hash>
+        <hash alg="SHA3-384">8122ee814f632335af6a5ea8bcdbee1d16df7e092650f094c3c4a0ce867b86ae51cd5802b778ba3027db36c79eb19bfb</hash>
+        <hash alg="SHA3-256">242a68987c315afcb317d8397292a081e8c1c4a6939c5109c7f428c8dd7c033d</hash>
+        <hash alg="SHA3-512">af606012fbdad59e6e75862c857da22e6e144de0c63d323e8c68f80f8e286f41c761601dd99001a9db4cb220f20c7f1604eaef04c09922ee4cf7ef974101bb42</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework/spring-core@7.1.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-framework/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/commons-logging/commons-logging@1.4.0?type=jar">
+      <publisher>The Apache Software Foundation</publisher>
+      <group>commons-logging</group>
+      <name>commons-logging</name>
+      <version>1.4.0</version>
+      <description>Apache Commons Logging is a thin adapter allowing configurable bridging to other,
+    well-known logging systems.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">954e27d33e55e587a4694d5952a0c5c6</hash>
+        <hash alg="SHA-1">e8f6313365dfa0580e49c58837afc8caa9b4ce05</hash>
+        <hash alg="SHA-256">d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc</hash>
+        <hash alg="SHA-512">5c333d925f81fdd09a80176ff15cd38381eb12e9ec2dac75f113d66006002175b33cdd9a0668100c5c6a49ae81f9f576909b89219a345a0075ed4683a997570a</hash>
+        <hash alg="SHA-384">31ed518d623d408894a188878693fd953a3aefebebdddc4a304769bf2862ae70623340cdea387b911a62ef7cb9043a37</hash>
+        <hash alg="SHA3-384">1c91fab5c64bfa679da2186cdef39a0360c9d18122bf37b4dd932eee4502527e8458b5c849dbcc11e46ef5fb87d1a777</hash>
+        <hash alg="SHA3-256">2189847ad7dd3d50bd17aab9dab8b31c8e7e25e72ca0d25ad83a4215bbfb5e2d</hash>
+        <hash alg="SHA3-512">f57be786553cc10966ce4af25ce401125ae76f6ee569812eafd67a6eaff06618ae835d637e5e198bd121463afa4993db61975f4ed0380fe1dcbfe3108b3ada51</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+          <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/commons-logging/commons-logging@1.4.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://commons.apache.org/proper/commons-logging/</url>
+        </reference>
+        <reference type="build-system">
+          <url>https://github.com/apache/commons-logging/actions</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://repository.apache.org/service/local/staging/deploy/maven2</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://issues.apache.org/jira/browse/LOGGING</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://mail-archives.apache.org/mod_mbox/commons-user/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://gitbox.apache.org/repos/asf/commons-logging</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.aspectj/aspectjweaver@1.9.27?type=jar">
+      <group>org.aspectj</group>
+      <name>aspectjweaver</name>
+      <version>1.9.27</version>
+      <description>The AspectJ weaver applies aspects to Java classes. It can be used as a Java agent in order to apply load-time
+		weaving (LTW) during class-loading and also contains the AspectJ runtime classes.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">94accd32899c98edcd8158b021a421de</hash>
+        <hash alg="SHA-1">e137a6066a87eb5841112c5264329ff001011c42</hash>
+        <hash alg="SHA-256">d8f63b252500ba50ec201a2e9fd1de74603e46c9537896b9b0b4cf14b22dbfa5</hash>
+        <hash alg="SHA-512">7dca49e7359168fe314a06985911492361b1eead22f5b75a04db64f9231ea615cf1311449862bff7acc4eb498881ab21cfd0dcdd7df10c0d2dfc4b0acfa2f98a</hash>
+        <hash alg="SHA-384">a6dfa7ca9ac1387ee77089640571c392536bcf902cf3a657e5b2fae2600d407f9c9402145ba03f724b5989cc4e23dc49</hash>
+        <hash alg="SHA3-384">cdf23661eba6641ce221c6b5e0e2635e0412d3704216d5fbf5d53c2ecfba44f6e1a69779cad765c04d6934d1619e81f8</hash>
+        <hash alg="SHA3-256">6a0c1253cd7d6c80a38a70aba68cfd3f9e7f2b94984ce28b7d05240397b8031d</hash>
+        <hash alg="SHA3-512">34d051c8707db03d67ab60821ee7fef5dc9183f58a205bad16d8606e8331de581a08a615a5121fa87c77d6545b541a9ccc6234852dd86dd375278003870d41e1</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>EPL-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.aspectj/aspectjweaver@1.9.27?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://www.eclipse.org/aspectj/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse/org.aspectj</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework/spring-aop@7.1.0?type=jar">
+      <publisher>Spring IO</publisher>
+      <group>org.springframework</group>
+      <name>spring-aop</name>
+      <version>7.1.0</version>
+      <description>Spring AOP</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">588d30ba586abca54c1b212c926ac3f3</hash>
+        <hash alg="SHA-1">a582ee9ecba09a0cda76f2ab71de8ea0f70614a8</hash>
+        <hash alg="SHA-256">30832db7b40fe67a264b8a07734c731826d39c5cf7f3094371031ef2cd57932d</hash>
+        <hash alg="SHA-512">c9098bb86e178498e70706cbdcde356e503fd54eb58a555187dcd46ec9aceeb9dbcd31493eba29622ec3e0999aaeac058792562812f803854b4f7c270da43775</hash>
+        <hash alg="SHA-384">edfec96d6176b7d685873410ea4218d5287f9e9f1fc862fc7634c001e5f49509d128ea0f6f6e1600a7a8ed35eb8b0dcb</hash>
+        <hash alg="SHA3-384">29a300d55c310d20474a40b407c56f7efe738e3518dc56ae4e9d4070436409a4e942aeea22f9ccb8d8e03b69dc19b440</hash>
+        <hash alg="SHA3-256">c18f824710c811c412486d1a0e2ad3318402d5750382fdecbf3e80d78d74f63a</hash>
+        <hash alg="SHA3-512">668849ec47a1848be45c2b12b452123427bd2027ff86a294c03155282f3ef8f4b551abb9df9ee5cc6c11c1ad14acb4d010e5238829b5791471bc71fbffe020dd</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework/spring-aop@7.1.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-framework/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework/spring-beans@7.1.0?type=jar">
+      <publisher>Spring IO</publisher>
+      <group>org.springframework</group>
+      <name>spring-beans</name>
+      <version>7.1.0</version>
+      <description>Spring Beans</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">26c76a615909b9a46127231832249545</hash>
+        <hash alg="SHA-1">ebb6c6f0bc3f4e0284ffd6742a19a2763fcfc354</hash>
+        <hash alg="SHA-256">1bca5ec9840bd3d1d3b528170161c2eb263cb2614fdf07be433a023d826d4e8a</hash>
+        <hash alg="SHA-512">48afcb61363d6f18dfa469111413b4eb370c943dc9390b8c8e9e004e8b961556bfb40e5fd7ba23b75a39584ec3b1d56d7fd4733486cff5a3e13f8cd9f3a469bf</hash>
+        <hash alg="SHA-384">0e284a1ee53f8d6de60fc031c7685915a046fa7d63c6dbf32c549206f5dcb610e7c39aeec7524cb1bd8d23b5636b4dba</hash>
+        <hash alg="SHA3-384">781c3b56ecf81e9d3bd4cce5a134d8b04903d8145a55af08ef33b57e5d9f252a56c9e609888bc5d786445e24904462af</hash>
+        <hash alg="SHA3-256">5a0da1f9afcf2c5964e1fb376d2edc08b903319ddec596ba5cca0ab86f765ff9</hash>
+        <hash alg="SHA3-512">b85eea65f4f5a698c99ca3658e309c8201437074c15671fe9bc1067b16e1fbf2b41012389ce6f0108e9deb81e24f21aef1203574014755fa52cac7f7c77413d4</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework/spring-beans@7.1.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-framework/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework/spring-context@7.1.0?type=jar">
+      <publisher>Spring IO</publisher>
+      <group>org.springframework</group>
+      <name>spring-context</name>
+      <version>7.1.0</version>
+      <description>Spring Context</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">1b5138e78b64e33d4099bad4dfb72200</hash>
+        <hash alg="SHA-1">c9fd44e5ecf760e26624e06f5b9cfe7a81fc8eee</hash>
+        <hash alg="SHA-256">f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33</hash>
+        <hash alg="SHA-512">82b68c1c74b57f8dcdc2ceaac791285bdb152c682a14e19dce5682bdb4021d5ac3165ca99b13808a9f181cae8cdcf068df1084c591f6753302f2c4ab4a512a40</hash>
+        <hash alg="SHA-384">ef3764290befc2753bb7550f5df75519340749094f28a8e6ecc0e2f7f42a62c75708131a23efc1b5ceaa240e0bdcc6cd</hash>
+        <hash alg="SHA3-384">6762084bf12befbb9aba6c131633b541fe82a1db25bedecaa4a897be15dfebb101c86f7c44e76d07e7c7cff6ad1cde05</hash>
+        <hash alg="SHA3-256">6e0e25249ff8b0db8281da1865079d98abc66b3aeb356e8c73266610d3173e26</hash>
+        <hash alg="SHA3-512">e1ab187ee3e2a1713fc41a56b6b007ab3519b07e8f2e30a23f9126903fc3435cf777a648473b9f5e6c54499ce372e19f7b46aaff5c44695274a51b3e5d42b674</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework/spring-context@7.1.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-framework/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/io.micrometer/micrometer-observation@1.18.0?type=jar">
+      <group>io.micrometer</group>
+      <name>micrometer-observation</name>
+      <version>1.18.0</version>
+      <description>Module containing Observation related code</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">5a4750472a11b6c315e91096ec1d1be7</hash>
+        <hash alg="SHA-1">4931c0535b7c5b4da3f6f07ffb8bae52b2146cf6</hash>
+        <hash alg="SHA-256">b79fc1c35c67623ec4c40c5a6b50409c2c8085bc8d3b82267be09b96b9ccec77</hash>
+        <hash alg="SHA-512">73d6ce0000945972bd0dc452b3d4a2c38908b1de5e0c204ca514fe0b31dd21ea35e481c4fd18a62bd5b2b6fc61e4305efa139c4b30a1d95b7b7c7e480a341373</hash>
+        <hash alg="SHA-384">79007cf77478a316cdcc3bfff9777e8d770e68ae76b75c591fa0612345fd2fd962c5b4be0609bb99cc4aa39582b6d74d</hash>
+        <hash alg="SHA3-384">4ca15acf6b093bf04a422e296d2b6a2f5ae14d50aabc551655883ce96b1e63cb688756e9a0c2dc0ef866d49f29bfbf2d</hash>
+        <hash alg="SHA3-256">ed6eb283520f87efe65a5a4c947bb5cb935b66def7c796c273fd53eb01c23cef</hash>
+        <hash alg="SHA3-512">ad4dea1f721ab9b43534159b266e4fd40ae5fca374d702d07da4f2f9b7da2c49970d3d2c54d0e94cdf1138b4f6ab23ad6b0fe908e942069b74e8d044fefbf5b3</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/io.micrometer/micrometer-observation@1.18.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/micrometer-metrics/micrometer</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/io.micrometer/micrometer-commons@1.18.0?type=jar">
+      <group>io.micrometer</group>
+      <name>micrometer-commons</name>
+      <version>1.18.0</version>
+      <description>Module containing common code</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">5d55f7063d756ed1332db981163bb711</hash>
+        <hash alg="SHA-1">bbc61093f157420ad19075123cd1cf32ddae1bc5</hash>
+        <hash alg="SHA-256">5cdeac0b935d3d669f5f10c7e5eca4150dc20c4f31681efb9052d2a384b2f8b0</hash>
+        <hash alg="SHA-512">488c2d88aa9487df249ac2f7b179beac4a27edf80369f788fdbe509a30f33a355cfbf2c5195ce968fcfa79569c62607a2ffad05f4981c7026849f80b767dffd4</hash>
+        <hash alg="SHA-384">d4da622741f49b03744c2b37916100e293c40df56965139fa38bc2f7341ecca9a8e469fd62d1939b24a4c971307e7f68</hash>
+        <hash alg="SHA3-384">3386819df6e44a9d72c3e220d25f2a494ec3a7ad2b1517eeb683849b73a3ec9a920be6011bf5552a25668d08a6eb5228</hash>
+        <hash alg="SHA3-256">80884f4046a382bb8a7db62a28134d7fec64b9a79a018177e73a48a0bddec6bf</hash>
+        <hash alg="SHA3-512">d92048a8a56e002fffc05bc1a62c43e4f7d3f424918352e5069d5044a0d15978f471d4a9318a551a16e61db69e9c1ace0db320b1546b3dd724e342605c1b5fa3</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/io.micrometer/micrometer-commons@1.18.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/micrometer-metrics/micrometer</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework/spring-expression@7.1.0?type=jar">
+      <publisher>Spring IO</publisher>
+      <group>org.springframework</group>
+      <name>spring-expression</name>
+      <version>7.1.0</version>
+      <description>Spring Expression Language (SpEL)</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">82c9a168cf0e08bfc9a9a5c007892158</hash>
+        <hash alg="SHA-1">761bfe8c794fed99970d2f5b2d0d126e07ce4147</hash>
+        <hash alg="SHA-256">8f17a06baf7087911469dbcccc723ba4744cf4e5a0af0dc55af5dcb713a9d20e</hash>
+        <hash alg="SHA-512">4325acb7a43337514db2a6c09e92bd3a0cf05585fa56e95a4585b6282bbd812a9f54f9f24acf0c2b3ed679c4139912c9470904939408f92a84ad61fa8acc9c5e</hash>
+        <hash alg="SHA-384">1a25338c99351cc2783d0c5ca047d3b5efbf81380ea79b919e074b1a30079f83e3f1baa5b27959fbe58e927a0508d7fe</hash>
+        <hash alg="SHA3-384">8617ef15bc68f30bb4c36826825543c440651c700c96ef29190a63ec3b669c25bdfe23850aec25148203714264a18d77</hash>
+        <hash alg="SHA3-256">ffac73320684a4ec3136c966bc2dfb1ecfe70b8213829250a96b46984f82df0c</hash>
+        <hash alg="SHA3-512">ed6286e50deb1f2dab9b0630ac6c2fe455c8193f3cd2ee9f09bb8e3c0261b765d1fd3904138ad1efdcbd6d50277fcb09b168c60292d2affad631ccf2e3cc98d7</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework/spring-expression@7.1.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-framework/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework/spring-web@7.1.0?type=jar">
+      <publisher>Spring IO</publisher>
+      <group>org.springframework</group>
+      <name>spring-web</name>
+      <version>7.1.0</version>
+      <description>Spring Web</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">ae06c95003e7cfa189282bf7415c3eb3</hash>
+        <hash alg="SHA-1">716a572fdd31ec77ca8cf273cd4d72606f88fe16</hash>
+        <hash alg="SHA-256">ef4359e641b60aeeb5d3d2cdb0de7d0bad1f37a5f2e47c51b908539475d5f833</hash>
+        <hash alg="SHA-512">24082c5441a5c4b3b94f6f413f654ccd99ea1a1b47c59c7a5794b13de5a3b4a58762129ed9cb67c2119338f2075f296b2425f34b455a565bf125ae6c597bcf8c</hash>
+        <hash alg="SHA-384">587ceb03af7fe2d6df03be766f95d65ad4761d2401982942408cbd9dde43a84e4f9195182a1740bd255e64f99ef16dec</hash>
+        <hash alg="SHA3-384">34680508694f92b6ccc88a4d5afbc54550a22c84562e077eba7d6bf1bfecdcc5511f542dd43396e3a0a5edd624f7c0b9</hash>
+        <hash alg="SHA3-256">ebdd8d7805b6a8a1091fbe1fbfc482089f839caa511a71abb3d5b45e228d0097</hash>
+        <hash alg="SHA3-512">5ddadcbabce4b7e4d29e1439b4bc8b73aa48897ae975c036e3c92b20951c5c3ecbb7843c2e83375af51fd23d7e6d67a7828d8d158b63d3cf9b56bb256e636ad0</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework/spring-web@7.1.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-framework/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-framework</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/jakarta.servlet/jakarta.servlet-api@6.1.0?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>jakarta.servlet</group>
+      <name>jakarta.servlet-api</name>
+      <version>6.1.0</version>
+      <description>Eclipse Enterprise for Java (EE4J) is an open source initiative to create standard APIs,
+        implementations of those APIs, and technology compatibility kits for Java runtimes
+        that enable development, deployment, and management of server-side and cloud-native applications.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">314c930b3e40ac1abc3529c7c9942f09</hash>
+        <hash alg="SHA-1">1169a246913fe3823782af7943e7a103634867c5</hash>
+        <hash alg="SHA-256">8a31f465f3593bf2351531a5c952014eb839da96a605b5825b93dd54714c48c4</hash>
+        <hash alg="SHA-512">8651fc14b79e284fe29dff5b2cadbf6748615ececde798c42687472f4f6fd1f80ee05ec53794021c62a11abed0c0170bb08b28d3f9cd7f562eb320bc9870ddec</hash>
+        <hash alg="SHA-384">48b2a26351619286ffe41d25e5e61cbc0eb8a5a648a205d0f8db48178278cb16850469fe8dbc219aee0ee37f4081c248</hash>
+        <hash alg="SHA3-384">2047f0b88a12619fb3f07a98048fc405e9cec4ddee6af2a2efc06c1172d2bebefc6c23bdb4df0a1054060f91d5cc5617</hash>
+        <hash alg="SHA3-256">4b506d06772f32251cadc40251623ebd4f3144531249ce4821787b1a9c4a55b3</hash>
+        <hash alg="SHA3-512">07632a67f7ca7b460cfc3042ecf97f9097e7d7638209434def89a3bd55da5a31e287f32def27ce776d5775ec0629979abb08fe2836d88d638802194af0320fe0</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>EPL-2.0</id>
+        </license>
+        <license>
+          <id>GPL-2.0-with-classpath-exception</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/jakarta.servlet/jakarta.servlet-api@6.1.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://projects.eclipse.org/projects/ee4j.servlet</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://jakarta.oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/eclipse-ee4j/servlet-api/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://dev.eclipse.org/mhonarc/lists/servlet-dev</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse-ee4j/servlet-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>org.glassfish.jaxb</group>
+      <name>jaxb-runtime</name>
+      <version>4.0.9</version>
+      <description>JAXB (JSR 222) Reference Implementation</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">5a09f7188a527773fc71f0ac8ca30652</hash>
+        <hash alg="SHA-1">500c199572538675d2819c938fbafe34935d8d6b</hash>
+        <hash alg="SHA-256">93e09b7316b6af68d6e2083e4c297daf28e8957f45d725077af812c0b12c39ab</hash>
+        <hash alg="SHA-512">9f423f0bf977b4648254c18ab1b48a73e37266246f04fd7a1e7e7efb9cb936662016bf3d2e6e1d9e16ae18eb575778800808845733a8fcb3239665b7f338a058</hash>
+        <hash alg="SHA-384">75d8d1152da59f7d9ec4cec983d0aca389f7404587f32ac491c08b7c204ff4295c1eaef37f9c1340ce5aaab205986106</hash>
+        <hash alg="SHA3-384">16eb766449c17691ae0ed0500bd578b3568bb9b42070f96d3776ada74ce56554f948ffbc6debd39b5a620332a95be576</hash>
+        <hash alg="SHA3-256">889a0912554cb74d05de386d7275a2e90522817a0e9ee8a417982939dec3ce43</hash>
+        <hash alg="SHA3-512">b4b1a127515d5e1f83b9ec63f37a40c37565d8e79593d5276f30544ecd1ecf14d6ab423c4feaa7fa45d4f89b6d2ad318ab346ba6a2a2e2e27e0ab7af21b88587</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://eclipse-ee4j.github.io/jaxb-ri/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/eclipse-ee4j/jaxb-ri/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://accounts.eclipse.org/mailing-list/jaxb-impl-dev</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse-ee4j/jaxb-ri.git/jaxb-runtime-parent/jaxb-runtime</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>org.glassfish.jaxb</group>
+      <name>jaxb-core</name>
+      <version>4.0.9</version>
+      <description>JAXB Core module. Contains sources required by XJC, JXC and Runtime modules.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">cfe79c0de53d009f9b171d1320f7879a</hash>
+        <hash alg="SHA-1">3f32ec949d109d666fa30994223d1c25a47b105f</hash>
+        <hash alg="SHA-256">6b014df25d22c8446cc2df0a378c5b2137747f197a731d99eb24c756b26f7e8d</hash>
+        <hash alg="SHA-512">66b9b7229aae2c0f74213bed97a8cc6cdbaadd68b2335424718c36e2cec0a8c03b7960128dcf77082b7edb2df053262290ee76d988197ffc2c057a6b9a45a047</hash>
+        <hash alg="SHA-384">6a4fad8a4b0c0ce1ed18fac77d171eadfd5d20eecef45ebc580255f633f1ec523f270696e836a199e4186025dcb10445</hash>
+        <hash alg="SHA3-384">e1f08bbac17ab5f35189c17acf46fa1d7a5d5b1e3b02cc6e1f3113291935e6ef5103d729f92f683d2d45dc4bdb5cba79</hash>
+        <hash alg="SHA3-256">9919fd1d9292c1ed357b4d7f27a936fdb44ff52affa223a62558414d791c616b</hash>
+        <hash alg="SHA3-512">7890e6f8504ce73a09e5db6f5b660c9b23f05e29160dc5de017411f21bdbcfb7a3ca2f0eaef563e6a10fbf30016ab42391290f8f5a9a16abd5dfb297f5b6430c</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://eclipse-ee4j.github.io/jaxb-ri/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/eclipse-ee4j/jaxb-ri/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://accounts.eclipse.org/mailing-list/jaxb-impl-dev</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse-ee4j/jaxb-ri.git/jaxb-core</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>jakarta.activation</group>
+      <name>jakarta.activation-api</name>
+      <version>2.1.4</version>
+      <description>Jakarta Activation API 2.1 Specification</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">bc1602eee7bc61a0b86f14bbbb0cc794</hash>
+        <hash alg="SHA-1">9e5c2a0d75dde71a0bedc4dbdbe47b78a5dc50f8</hash>
+        <hash alg="SHA-256">c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004</hash>
+        <hash alg="SHA-512">cd078772acb5ebf1f90f7c737f372b7e86a5ce31b995ed759526a9eee73fd89f97e506f9a208ba3b73e757cb78830b829733411cf7989680aea2272abba7323b</hash>
+        <hash alg="SHA-384">0b9a413939a024f562c15e60b11f85c336620987441fb053645499704960464d01ae83e9989b43ae6cd4f2164eb0cebe</hash>
+        <hash alg="SHA3-384">d2fa51a3e18ced20f097ae019982cbd945942103df59327f319c64eeef1c109d6262d1de332fa2b6dfde41c98a9e7b2c</hash>
+        <hash alg="SHA3-256">b259d17f48ae1f357a28b9c33b66fbcae50eaa86d61ac3c8cbc5184e7914d2d5</hash>
+        <hash alg="SHA3-512">aae6a55fe1fa397b13b1bcb5a05ccc3e4e87049865233482dc09a8ab2af3eb128646394e3ef529609031e7c6c2215c91ffd27de06cd97ca9ae7e07bd4b9595bd</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/jakartaee/jaf-api</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://jakarta.oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/jakartaee/jaf-api/issues/</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://dev.eclipse.org/mhonarc/lists/jakarta.ee-community/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/jakartaee/jaf-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.eclipse.angus/angus-activation@2.0.3?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>org.eclipse.angus</group>
+      <name>angus-activation</name>
+      <version>2.0.3</version>
+      <description>Angus Activation Registries Implementation</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">ad20392145690b36b4f950fe31a31a2a</hash>
+        <hash alg="SHA-1">7f80607ea5014fef0b1779e6c33d63a88a45a563</hash>
+        <hash alg="SHA-256">a6bd35c538cf90fff941ad6258c40c08fca0b5c9c3f536c657114f27ce0527a7</hash>
+        <hash alg="SHA-512">efb987b781f665589b2a524d86826ffcf37eaf105b2f823be124fded85bd118098c0749b5d268373d00b1d3b8bf0f89f86670444f9990b91948704a7052376e1</hash>
+        <hash alg="SHA-384">4086b356cdf168e28a09dfa2ee9cd54926491438d556e4608508ae6a895929adf63f3a259779c83624a9bb1f886efb6d</hash>
+        <hash alg="SHA3-384">7b79721ec0b28964fad4bf56ffc3be67d81b62e45a4ac703917094e281c125834b9bebcc0623176d4904c5b50c94450e</hash>
+        <hash alg="SHA3-256">aecadbd33e92abf894ae28c8cc609f5f85e8af736621c44fb71b84ca34e91247</hash>
+        <hash alg="SHA3-512">ebdc07c3b3cf0817f6d9ee54bb23461657f213648b70f6c7f634a1028cdf1522d5b5a7e2168130f72afa112f36cb08858d1c94bb67b40a0f051f567b4d696d1e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.eclipse.angus/angus-activation@2.0.3?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/eclipse-ee4j/angus-activation/angus-activation</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://jakarta.oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/eclipse-ee4j/angus-activation/issues/</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://dev.eclipse.org/mhonarc/lists/jakarta.ee-community/</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse-ee4j/angus-activation/angus-activation</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.glassfish.jaxb/txw2@4.0.9?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>org.glassfish.jaxb</group>
+      <name>txw2</name>
+      <version>4.0.9</version>
+      <description>TXW is a library that allows you to write XML documents.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">09ca7799e2d1a5b484e1290db7bb9344</hash>
+        <hash alg="SHA-1">70325ebdebca3e7aae1dfa395fd41fc25d8a6f4e</hash>
+        <hash alg="SHA-256">d6343e5945d87266ca4e8974a0a2a876e1bd147a00fb65ed3f2e1a3a00f3a82a</hash>
+        <hash alg="SHA-512">84d0459954e53b6daf90fc6550a44385cb8a559005994fef1701e1528db311f5250dbefe54dd6dc1b09a6fb76e03d87f8d6fef256eece2289c5de433513cf01e</hash>
+        <hash alg="SHA-384">71a2864684dc808a7526e6d739db22df91bc709b4c99cfb192c91d764ba30ae3e4d6114ebebae43a106e6ae06cfcfcce</hash>
+        <hash alg="SHA3-384">5e2898d9b8ac8644e3a4b3e04869e793db4cf8782d7c27c76c284c57547fd26d4b48f6b20350f78095cc994fe50d121b</hash>
+        <hash alg="SHA3-256">c7e005e9917a481dae07019db4fcbce844fd5f94882a49f2ec1f3a52bb347659</hash>
+        <hash alg="SHA3-512">11f22e8e5c31d46697b6234a9c67526ce8eb88b9cf4457d1e19302ce14944694f596799cb2f45d93b84c6d0935dcb3838831ba8c75d15730ac38a57318664010</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.glassfish.jaxb/txw2@4.0.9?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://eclipse-ee4j.github.io/jaxb-ri/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/eclipse-ee4j/jaxb-ri/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://accounts.eclipse.org/mailing-list/jaxb-impl-dev</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse-ee4j/jaxb-ri.git/jaxb-txw-parent/txw2</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>com.sun.istack</group>
+      <name>istack-commons-runtime</name>
+      <version>4.1.2</version>
+      <description>istack common utility code</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">535154ef647af2a52478c4debec93659</hash>
+        <hash alg="SHA-1">18ec117c85f3ba0ac65409136afa8e42bc74e739</hash>
+        <hash alg="SHA-256">7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee</hash>
+        <hash alg="SHA-512">c3b191409b9ace8cccca6be103b684a25f10675977d38f608036ffb687651a74fd4581a66e1c38e588e77165d32614e4b547bff412379f7a84b926ccb93515bb</hash>
+        <hash alg="SHA-384">9b8e20b08b109c485c654359ede00fcef74d85ac18f9c7978acd47bf630838d21ea193f79d144e66cf0f6992efd82ff8</hash>
+        <hash alg="SHA3-384">81c4cf19a5d0f078263cc8f9320d4208da28e25b93c1f45885e237148a3a7c7266ba7586a1eb5cd3efc86be6f90082bc</hash>
+        <hash alg="SHA3-256">218aa7dd7bca7cfdbee752bb1c2737a7066b47058a42b4ee466a14350bcd2741</hash>
+        <hash alg="SHA3-512">74770476681a130a3057fdfa2df3977b8aa9bbf1a520d9481694d0e9e0635c2e88d74ff73bbb870de34d93d0a4b6eae7f030e4ba12fbcc51debde58897fdcb6c</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://projects.eclipse.org/projects/ee4j/istack-commons/istack-commons-runtime</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://jakarta.oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/eclipse-ee4j/jaxb-istack-commons/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://dev.eclipse.org/mhonarc/lists/jaxb-impl-dev</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/eclipse-ee4j/jaxb-istack-commons/istack-commons-runtime</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.8?type=jar">
+      <publisher>FasterXML</publisher>
+      <group>com.fasterxml.jackson.core</group>
+      <name>jackson-databind</name>
+      <version>2.21.8</version>
+      <description>General data-binding functionality for Jackson: works on core streaming API</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">eacb44f3b4e1b133d743d0166af82e97</hash>
+        <hash alg="SHA-1">c3ebe92d2efdba6ebf85d0eaa05a3a1724dab67e</hash>
+        <hash alg="SHA-256">ad77f2285717e2f34c319d988b7c85783a47d0b33f33a501d1fcbf196e61bbaa</hash>
+        <hash alg="SHA-512">c59dd9b44473a279ac1d558257df10c121adc910d125e045ae72aa5df441b9512f3a57e659cfe0b74f027191b8b6adca8139ad58325f49e48d2f9a37cb4f40b7</hash>
+        <hash alg="SHA-384">98936b955bb08444b1825d64ad120e348c186aadb5da2ab40902bcd9833bcfdc85e05bb1216576c73a4eda251b742771</hash>
+        <hash alg="SHA3-384">39d8c68b48ee703859589c397abd7f133b83e9327aef52cedf53aec859c1963ccbf66bcbbee8da6b61a21c0d5517b349</hash>
+        <hash alg="SHA3-256">748a9c128f2e179cebab92f91444a57906e5e42e4ad2b1d296fc12d4bed548c6</hash>
+        <hash alg="SHA3-512">a146da179c78eaebde367936799b7b59cad214daca47c66256aaf4d3a36c43cf65752fc8283c6d3c5d7d65b221eb42f07d6634b26f4d2cb090bdcf8cb66de7a0</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.8?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/FasterXML/jackson</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://central.sonatype.com/api/v1/publisher</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/FasterXML/jackson-databind/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/FasterXML/jackson-databind</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar">
+      <publisher>FasterXML</publisher>
+      <group>com.fasterxml.jackson.core</group>
+      <name>jackson-annotations</name>
+      <version>2.21</version>
+      <description>Core annotations used for value types, used by Jackson data binding package.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">e0d0c3e7300954f73e43c67d933aaea4</hash>
+        <hash alg="SHA-1">b1bc1868bf02dc0bd6c7836257a036a331005309</hash>
+        <hash alg="SHA-256">53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b</hash>
+        <hash alg="SHA-512">d832a99867acc2d5afb2596da760c50e6a6b54c1bbc8e6c4186f267a16e1d55c7a916ef8b034ad6b277c41e3342b91dcdc2e3dcea8bdccfe89e7c147894591be</hash>
+        <hash alg="SHA-384">30b15d68f8da6f6c26aa9f6c95d09152b6c1a8092cd976cf600d63d1751509a73865f937e0ad97d8d55bf20f6a749b44</hash>
+        <hash alg="SHA3-384">5205b51f6ed689cf31b58b98a61ca9e17a439c15d669dcb408ec4d430e77ac9ac57d39d5ca1f9973e8d184f6dd57ec4f</hash>
+        <hash alg="SHA3-256">d6782d188a72b2bb96e4b595343e783012b3f98c30f7b9950244c21739334509</hash>
+        <hash alg="SHA3-512">b648f1e9ffe818227d53fbde409e61858ac22d3f78705eaf08065587ed512c9b33b0f5e2222356bfb33fb2973bb5a3184e31d2a7099f8fc8d2fd23eb4612a4bf</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/FasterXML/jackson</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://central.sonatype.com/api/v1/publisher</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/FasterXML/jackson-annotations/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/FasterXML/jackson-annotations</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.8?type=jar">
+      <publisher>FasterXML</publisher>
+      <group>com.fasterxml.jackson.core</group>
+      <name>jackson-core</name>
+      <version>2.21.8</version>
+      <description>Core Jackson processing abstractions (aka Streaming API), implementation for JSON</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">7a0e2423b9aaed68f0ad866c98074edc</hash>
+        <hash alg="SHA-1">6343fa08a059a4f5afa7411c8c04652f2880d69b</hash>
+        <hash alg="SHA-256">604ef7765013daf5cde192e40bc4c8412c4ca93f4aaf7bf8e9a62fad1e1026bb</hash>
+        <hash alg="SHA-512">afdde0d5cf8ea50c34968e02c4cfbf2c79cef2498bec3eaa4c85e2ac69bcd4b30884ebbbf22d52de35fae19095a2d624d3602e5c6b5c514a4ea9a6a8e4e97f10</hash>
+        <hash alg="SHA-384">72f45be7cb7e58420ff4fa56e66c282bd5363bec8fc2185cad0f212b82bcc563bcb6f1cb218a31248be51b2f449aac99</hash>
+        <hash alg="SHA3-384">5ffea2feb3825ce754ea9663227f766382784cc4d0c0b4d418d58f723b394bde4050c85f53fd76bd724a4bf0c9545f1d</hash>
+        <hash alg="SHA3-256">7ef384753658e3ee321000d7efe46071e07b33634a7e04be956bb9556fdc779e</hash>
+        <hash alg="SHA3-512">984eb369143729072d6cc699b532eaacd5d630013240a255513a204139850f7f4f6617a65e102e45848bf22a2763652b5aa1d285f09708cc2c0fa191e53953f4</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.8?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/FasterXML/jackson-core</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://central.sonatype.com/api/v1/publisher</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/FasterXML/jackson-core/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/FasterXML/jackson-core</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/io.projectreactor/reactor-core@3.9.0?type=jar">
+      <publisher>reactor</publisher>
+      <group>io.projectreactor</group>
+      <name>reactor-core</name>
+      <version>3.9.0</version>
+      <description>Non-Blocking Reactive Foundation for the JVM</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">54aa656fea76d3ae52d90145034c118f</hash>
+        <hash alg="SHA-1">f64968d95a1b8d16a747f11b4d12f4ff8a86d976</hash>
+        <hash alg="SHA-256">545d1f6da7e326568bbf71b56954785c4a88c4256206bb6f3294b79a7577c792</hash>
+        <hash alg="SHA-512">1a9fd0beefe8566f4aa16fc10c8a1427e0736ed69262c5835e260711aa0f72f742d07d45f384b44662cbb8336b4c075e03fd47421695db18fad79690f229e82c</hash>
+        <hash alg="SHA-384">db5ce556938b0bcdf6511d64192db18df6936362c845ff6a193a5a9a7fb58c5a5e2404d7ab11dafce33c008da0d71d5f</hash>
+        <hash alg="SHA3-384">3c54eab0ca9c36d2fadbfbc14ff1fb0841a001b7926658d042053242bf59a07129727089de19409c31414e0c4cddeced</hash>
+        <hash alg="SHA3-256">0f35aace31c8d44b20bffa201f015d0d1377536edecfa8a31db2bca8341683de</hash>
+        <hash alg="SHA3-512">910bf58d90a8f414fef4753257399680d75f943f9bf3d3359c16f466786b798954a4583619da74630d6c6aacf5c7c7b2f4b865b8aba83f24a50922c51d1d8d77</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/io.projectreactor/reactor-core@3.9.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/reactor/reactor-core</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/reactor/reactor-core/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/reactor/reactor-core</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar">
+      <group>org.reactivestreams</group>
+      <name>reactive-streams</name>
+      <version>1.0.4</version>
+      <description>A Protocol for Asynchronous Non-Blocking Data Sequence</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">eda7978509c32d99166745cc144c99cd</hash>
+        <hash alg="SHA-1">3864a1320d97d7b045f729a326e1e077661f31b7</hash>
+        <hash alg="SHA-256">f75ca597789b3dac58f61857b9ac2e1034a68fa672db35055a8fb4509e325f28</hash>
+        <hash alg="SHA-512">cdab6bd156f39106cd6bbfd47df1f4b0a89dc4aa28c68c31ef12a463193c688897e415f01b8d7f0d487b0e6b5bd2f19044bf8605704b024f26d6aa1f4f9a2471</hash>
+        <hash alg="SHA-384">ce787a93e3993dca02d7ccb8a65b2922bc94bfaf5a521ffb5567300a9abc3c222ebbfffed28f5219934ceb3da5b3e9c8</hash>
+        <hash alg="SHA3-384">68daf9498232897989ee91c1ad47c28796c028658cfe023c2907152cd64ac303a3bd961e5d33d952be7441bee7ff5f14</hash>
+        <hash alg="SHA3-256">0c2165ea39330d7cccf05aa60067dc8562a15db7f23690c8d4fc71cd3e49fdd8</hash>
+        <hash alg="SHA3-512">19c2d866a6c4d7c61ceb63d3b98324928eac880c8f23d84202c1145b4779438b1b275f1d20c74b06ecb0fbfe83baaecce3b4366ead0f7cc8b7b6916a8910c944</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT-0</id>
+          <url>https://github.com/aws/mit-0</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>http://www.reactive-streams.org/</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar">
+      <publisher>VMware, Inc.</publisher>
+      <group>org.springframework.boot</group>
+      <name>spring-boot-configuration-processor</name>
+      <version>4.2.0</version>
+      <description>Spring Boot Configuration Annotation Processor</description>
+      <scope>optional</scope>
+      <hashes>
+        <hash alg="MD5">66b4a7b84636833af9cdac8cec406423</hash>
+        <hash alg="SHA-1">67a406a33e83d3b441b0bdf2e126717da092c42e</hash>
+        <hash alg="SHA-256">939409fa37050f6dd871addb21e4664684ee58646d3a1c91a7be5a8b526b1561</hash>
+        <hash alg="SHA-512">3637d79f191803a7a84b99cbddce223182e1a48d00c6870fa8f564f9a3a7bb441d1121565da3aeef2d1ddac01bdfeda62968f7f3cf6d44b99d6d567231dfdb60</hash>
+        <hash alg="SHA-384">20887252253032d23f569d83136752f092d2f7b89302450362f6ffeda1ec1018f349b16de47cd24e01bef9ef6a455169</hash>
+        <hash alg="SHA3-384">eae78f1b542dd6f765e39c60bc63a7ad75544be7454ce7ea08ff801aff64e6ec12cdb06cefac028f292d2c33f8cda1c4</hash>
+        <hash alg="SHA3-256">f9f481cc0dda45bbbb242b67ab4d7574cb7338e467f9fe5bf84560dcb80a8755</hash>
+        <hash alg="SHA3-512">d5f08afc97e5bf8b168d130d857371c0c6642421d36d1a1e2a13514b87081e5e2800acae384c051ad939b29d187cf417eea7dde141d61b9132a73dd6f3dd2ab6</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://spring.io/projects/spring-boot</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-boot/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-boot</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar">
+      <group>org.projectlombok</group>
+      <name>lombok</name>
+      <version>1.18.48</version>
+      <description>Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">1c6eba25072e06dd6dc539c1db0de929</hash>
+        <hash alg="SHA-1">6858f13541bab505384f07053c5a7b539bbfd3e3</hash>
+        <hash alg="SHA-256">85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b</hash>
+        <hash alg="SHA-512">6685b753b9a6eb579676a6844a54d8f41935392dc5feaafed915773179b50f7d564b072840044e7d0926474598c2f157806345f42a52980ec3aa36c92b713619</hash>
+        <hash alg="SHA-384">efeb3263f857c45f350b26ce3643bd8ba94782be373b0b49a7ee3d9d94dfc4c055b888723ed906af166692a2fc1237df</hash>
+        <hash alg="SHA3-384">5e5a70aabc33265a8e38218f7f5e0429a895dc2613452c7e7fb5e994b19ae42ad1da91213759bb9f7769ca29c91cddeb</hash>
+        <hash alg="SHA3-256">bd14df36bc3aef79c973b96df8e09070fffdae8877f533bf257b7881ce4fb4dd</hash>
+        <hash alg="SHA3-512">166c68c38bcbdd90f7fe56e6573a32de394fafdd19fb3888378fe31d9ae815511977ec8191066694eb134bfba538138fd03d782255f5d2bd522a5e549b8d5f02</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.projectlombok/lombok@1.18.48?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://projectlombok.org</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/projectlombok/lombok/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>http://github.com/projectlombok/lombok</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5?type=jar">
+      <publisher>Eclipse Foundation</publisher>
+      <group>jakarta.xml.bind</group>
+      <name>jakarta.xml.bind-api</name>
+      <version>4.0.5</version>
+      <description>Jakarta XML Binding API</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">935053b2c792f34c7ea3a238ea96f3ac</hash>
+        <hash alg="SHA-1">161811f36cad3c65991502e80317f2f6703361df</hash>
+        <hash alg="SHA-256">5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216</hash>
+        <hash alg="SHA-512">3f3e522bd716ab6842ba2eed8bd44fc7d859ca5a3798e5adf2447eabde1c5d3b74b6f58d217d6cd772cbb034e4f003d9f9e10fafa15f4e108ea802548d1e5044</hash>
+        <hash alg="SHA-384">0030a82d345127efdf52273c7ed5939deb67163821d73ba6050f51d5b6d918539c43a8c1e04594afce16e0b47b4576aa</hash>
+        <hash alg="SHA3-384">9161e41f583009e64c236660b561acb1c04e3f46adde5383cb0006a31a71884c6580548ba583530460d04801507447a9</hash>
+        <hash alg="SHA3-256">f5490e1ab440817067b53e3c381c7d6eb4fa86d8eeed297f89ae1b7e5f31424a</hash>
+        <hash alg="SHA3-512">4f4d18ab8edf47e5debf05fdd52f92f2d18d4089e7d705300830be0964bba93c6ff810e308bad2f5e4875e5588cab171221027c4704315388ca4668b195d25eb</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/jakartaee/jaxb-api/jakarta.xml.bind-api</url>
+        </reference>
+        <reference type="distribution-intake">
+          <url>https://jakarta.oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/jakartaee/jaxb-api/issues</url>
+        </reference>
+        <reference type="mailing-list">
+          <url>https://dev.eclipse.org/mhonarc/lists/jaxb-dev</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/jakartaee/jaxb-api.git/jakarta.xml.bind-api</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:maven/com.power4j.fist4/fist-support-spring@4.0.0-rc4?type=jar">
+      <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"/>
+      <dependency ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar"/>
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+      <dependency ref="pkg:maven/commons-io/commons-io@2.22.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.aspectj/aspectjweaver@1.9.27?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-aop@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-beans@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-context@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-expression@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-web@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/jakarta.servlet/jakarta.servlet-api@6.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9?type=jar"/>
+      <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.8?type=jar"/>
+      <dependency ref="pkg:maven/io.projectreactor/reactor-core@3.9.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+      <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"/>
+    <dependency ref="pkg:maven/org.apache.commons/commons-lang3@3.21.0?type=jar"/>
+    <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+    <dependency ref="pkg:maven/commons-io/commons-io@2.22.0?type=jar"/>
+    <dependency ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar">
+      <dependency ref="pkg:maven/commons-logging/commons-logging@1.4.0?type=jar"/>
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/commons-logging/commons-logging@1.4.0?type=jar"/>
+    <dependency ref="pkg:maven/org.aspectj/aspectjweaver@1.9.27?type=jar"/>
+    <dependency ref="pkg:maven/org.springframework/spring-aop@7.1.0?type=jar">
+      <dependency ref="pkg:maven/org.springframework/spring-beans@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.springframework/spring-beans@7.1.0?type=jar">
+      <dependency ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.springframework/spring-context@7.1.0?type=jar">
+      <dependency ref="pkg:maven/org.springframework/spring-aop@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-beans@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-expression@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/io.micrometer/micrometer-observation@1.18.0?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.springframework/spring-expression@7.1.0?type=jar">
+      <dependency ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/io.micrometer/micrometer-observation@1.18.0?type=jar">
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+      <dependency ref="pkg:maven/io.micrometer/micrometer-commons@1.18.0?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/io.micrometer/micrometer-commons@1.18.0?type=jar">
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.springframework/spring-web@7.1.0?type=jar">
+      <dependency ref="pkg:maven/org.springframework/spring-beans@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/org.springframework/spring-core@7.1.0?type=jar"/>
+      <dependency ref="pkg:maven/io.micrometer/micrometer-observation@1.18.0?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/jakarta.servlet/jakarta.servlet-api@6.1.0?type=jar"/>
+    <dependency ref="pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9?type=jar">
+      <dependency ref="pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9?type=jar">
+      <dependency ref="pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5?type=jar"/>
+      <dependency ref="pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?type=jar"/>
+      <dependency ref="pkg:maven/org.eclipse.angus/angus-activation@2.0.3?type=jar"/>
+      <dependency ref="pkg:maven/org.glassfish.jaxb/txw2@4.0.9?type=jar"/>
+      <dependency ref="pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5?type=jar">
+      <dependency ref="pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?type=jar"/>
+    <dependency ref="pkg:maven/org.eclipse.angus/angus-activation@2.0.3?type=jar">
+      <dependency ref="pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.glassfish.jaxb/txw2@4.0.9?type=jar"/>
+    <dependency ref="pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2?type=jar"/>
+    <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.8?type=jar">
+      <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar"/>
+      <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.8?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar"/>
+    <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.8?type=jar"/>
+    <dependency ref="pkg:maven/io.projectreactor/reactor-core@3.9.0?type=jar">
+      <dependency ref="pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar"/>
+      <dependency ref="pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.reactivestreams/reactive-streams@1.0.4?type=jar"/>
+    <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@4.2.0?type=jar"/>
+    <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.48?type=jar"/>
+  </dependencies>
+</bom>
