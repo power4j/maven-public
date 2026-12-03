@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Dec 03 14:57:02 UTC 2026
+coca-common-0.4.1-javadoc.jar>=
+coca-common-0.4.1.pom>=
+coca-common-0.4.1.jar>=
+coca-common-0.4.1-sources.jar>=
