@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>com.power4j.tile</groupId>
+  <artifactId>tile-parent</artifactId>
+  <versioning>
+    <versions>
+      <version>1.9.0-SNAPSHOT</version>
+    </versions>
+    <lastUpdated>20261203143029</lastUpdated>
+  </versioning>
+</metadata>
