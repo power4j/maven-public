@@ -1,0 +1,679 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.6",
+  "serialNumber" : "urn:uuid:02aa6130-f83e-3457-b964-641578b68ff6",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-03T14:35:39Z",
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.3",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "e7c87ab327b65b23c681fc9dc8bb620b"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.power4j.fist3/fist-sde-extra@3.16.0-SNAPSHOT?type=jar",
+      "group" : "com.power4j.fist3",
+      "name" : "fist-sde-extra",
+      "version" : "3.16.0-SNAPSHOT",
+      "description" : "Fist Kit Build",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "GNU LESSER GENERAL PUBLIC LICENSE",
+            "url" : "https://www.gnu.org/licenses/lgpl-3.0.txt"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.power4j.fist3/fist-sde-extra@3.16.0-SNAPSHOT?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/power4j/fckit-v3/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-sde/fist-sde-extra"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-sde/fist-sde-extra"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+      "group" : "org.jspecify",
+      "name" : "jspecify",
+      "version" : "1.0.1",
+      "description" : "An artifact of well-named and well-specified annotations to power static analysis checks",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "d4fe1ea4d953b66fcb1d6043c22bffcf"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "3d60fd98eb8ade73004f4195c37b6317e02cf3d7"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "f7c6aea402675ed6d9286e6107d4bf6c2d1f757f9fce4c74807cbd43d426569324cf4c7faed28dc777e90ddb3a63db68"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "d462ead4749cc7b404b1699aedf472664e9bb38db769f2ec78a6457d2d080602f673af8b3114724dd92ee2262f464c41"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f9392a7b674c37a7617d7e5ab4a6197c235c0a036244eaf550291d6756c0f1c9"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "3154b4940937103d74b77eede7abc7034168dc986284ef00ab4e4d5b537ed6370c6856787ae50711e62906b3011243c9a656b659ddd025c1e6b828c44b980855"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://jspecify.dev/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/jspecify/jspecify/"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.power4j.fist3/fist-sde-core@3.16.0-SNAPSHOT?type=jar",
+      "group" : "com.power4j.fist3",
+      "name" : "fist-sde-core",
+      "version" : "3.16.0-SNAPSHOT",
+      "description" : "Fist Kit Build",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "7e80739b176f5d06dba5d0c7618161aa"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "0c927845372e12e4e51f9207a2ca8e23fee7d8e1"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "5d4fa5a8d5a64f80d47dc449e31b72a59e9493caccd8b903934f224c8e25af10"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "f053610ae4df86881305267658f88c43f22bc69e231048834a4acbeba9ad1cffda863340c14c29b1d9fb61d1393968655594465e847058b4ce875b450139fd0a"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "045db1fd2121b5e54d5db70e8a13d831563096b26fdfdad989fcc94ca6bd98c32d5ba71c027357f6f9ccca0af009317b"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "02a7c64c7be0f3dc6782a3eacbc115ada850f90de15fd584828ff572600734ca8895b955c2e0d3711b5708ffed5cd92f"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "2dcac81498b69b2a2bb8e92b02b81e0f75d2b4116f68d8178e3dbdbb7dd4c755"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "14368116168aa09444621978691becd48fd4266db986d0afa278b4969d3f051d9f85a6c45d6278c8b8eb178824f804257249dce7a84ab258471c4a522faf40aa"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "GNU LESSER GENERAL PUBLIC LICENSE",
+            "url" : "https://www.gnu.org/licenses/lgpl-3.0.txt"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.power4j.fist3/fist-sde-core@3.16.0-SNAPSHOT?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/power4j/fckit-v3/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-sde/fist-sde-core"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-sde/fist-sde-core"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.4?type=jar",
+      "publisher" : "FasterXML",
+      "group" : "com.fasterxml.jackson.core",
+      "name" : "jackson-databind",
+      "version" : "2.21.4",
+      "description" : "General data-binding functionality for Jackson: works on core streaming API",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "99769ad660a66c43caee5d539d19ed96"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "09e495680be707d466527d734368ebf36e464da2"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "3888e9e69ab66fbacaacc9aea0e9ffbf15368288e4aca468b024dba11c09fbf9"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "11df9de9e69c0261b206a6c9add1d995af2e0711f895e2c8521d6bd2bb555671af0c3709931f9fa8abf987df9f37f46b891ea7b86d6edc3f437c43a757db45e7"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "fdce9c6a945f19708b6b62134d581640de490ec5da5513548d714601dd676031d082cba8682467620df92fb7ad1da2ec"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "1802ae9db77d09667657e91e127edaaabc7f184173671fae18743974db7365b1862364910c52607f751602982fb82911"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f4518cc429021650e13029087ac3793d6fb0f6fbd2762dd7dd81124100d55c53"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "3056ee2af42c04c1af119ff4e7bed127e4ed428015b2105f5a618e4c13a740755b90422e7da194425ae501f663716a68738fedbf98fef2b59cbbb5d7cdc57be2"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.4?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://central.sonatype.com/api/v1/publisher"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/FasterXML/jackson-databind/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/FasterXML/jackson-databind"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+      "publisher" : "FasterXML",
+      "group" : "com.fasterxml.jackson.core",
+      "name" : "jackson-annotations",
+      "version" : "2.21",
+      "description" : "Core annotations used for value types, used by Jackson data binding package.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "e0d0c3e7300954f73e43c67d933aaea4"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "b1bc1868bf02dc0bd6c7836257a036a331005309"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "d832a99867acc2d5afb2596da760c50e6a6b54c1bbc8e6c4186f267a16e1d55c7a916ef8b034ad6b277c41e3342b91dcdc2e3dcea8bdccfe89e7c147894591be"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "30b15d68f8da6f6c26aa9f6c95d09152b6c1a8092cd976cf600d63d1751509a73865f937e0ad97d8d55bf20f6a749b44"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "5205b51f6ed689cf31b58b98a61ca9e17a439c15d669dcb408ec4d430e77ac9ac57d39d5ca1f9973e8d184f6dd57ec4f"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "d6782d188a72b2bb96e4b595343e783012b3f98c30f7b9950244c21739334509"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "b648f1e9ffe818227d53fbde409e61858ac22d3f78705eaf08065587ed512c9b33b0f5e2222356bfb33fb2973bb5a3184e31d2a7099f8fc8d2fd23eb4612a4bf"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/FasterXML/jackson"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://central.sonatype.com/api/v1/publisher"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/FasterXML/jackson-annotations/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/FasterXML/jackson-annotations"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.4?type=jar",
+      "publisher" : "FasterXML",
+      "group" : "com.fasterxml.jackson.core",
+      "name" : "jackson-core",
+      "version" : "2.21.4",
+      "description" : "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "2f3d2557bb48afa00fe924c9689ab3b6"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "56a503ba45016714394807ea89f95f5093760089"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "4b40a06396f239f8de2da57419adde6e94e5edc18a2171d471ea05eeed4e5c2d"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "61ae58e91d7773ee5afca6f51ffd3dd419017f6871a58825fec1f88badd9274d14fca81821a89b842f6f7467339797dfcf1e94051fdcfec6725fc4e50ad6a546"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "f9903a49b02145b425737c96cce15a17f0f895ad358031d8e8503a4dc64c356167fd4bbba2b5d62870920034e4bcc882"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "85a4816ecf418a912a31e520ad1bd9a2e9d09d88ab3d746c076e5efef05d8dc08f8f14a38ddbf8bfad915f5adb8023be"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "cff275255fe03dc2f99e7dda462236d4fe25e44a1214519047cfcfd68756d4d5"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "beae4ec10480d4b9ad9482ab203ebf13bdfaa719c20207c3f0e9110950fcc6db2dfca3b97bd2d3ea5e334b0701b01314105db8733fa527ec6c033b28c582ba49"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.4?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/FasterXML/jackson-core"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://central.sonatype.com/api/v1/publisher"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/FasterXML/jackson-core/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/FasterXML/jackson-core"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86?type=jar",
+      "group" : "org.bouncycastle",
+      "name" : "bcprov-jdk18on",
+      "version" : "1.86",
+      "description" : "The Bouncy Castle Crypto package is a Java implementation of cryptographic algorithms. This jar contains the JCA/JCE provider and low-level API for the BC Java version 1.86 for Java 1.8 and later.",
+      "scope" : "optional",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "be1401108af4f440b82b47194c72506b"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "830c8467bed8e4c1148262386b09fc42aedcf262"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "2af190b300cbb0b35e248ccf5f4a06b6072030aeb3da7a98ec73abe5b4cb371f"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "4502851281929ef645316ae96ad7d6db6a54d11ce024a66bec654c2eef62b80f174b67a2a15de86b2698f33b696459e21ecfec4a846350f4297394e9a331c43b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "57247c80abb35a29f4f4e0b6d21fd842635a37be2275bb2759e5a10095a9864ee30310fe4b630e22ff786f325fb9d8d6"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "202f0933e870819363c1f189f5afe122ea5308994d2b8b5ce737fd5fd80880339eec4bb99579145b505728fda75a353e"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "0719f22928c6193425cb53e335dae9bf103c49425276aad6833f8e7131b615e1"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "a77e4e6333032744f390c63a0a48c366bc1e0bcd4b5755f4ba18549be761af8ebe37e6fd2c7bec0f0c85fd235150fb7d4c57f3518b500dbd079749646ed3654f"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "Bouncy Castle Licence",
+            "url" : "https://www.bouncycastle.org/licence.html"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://www.bouncycastle.org/download/bouncy-castle-java/"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/bcgit/bc-java/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/bcgit/bc-java"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+      "publisher" : "VMware, Inc.",
+      "group" : "org.springframework.boot",
+      "name" : "spring-boot-configuration-processor",
+      "version" : "3.5.16",
+      "description" : "Spring Boot Configuration Annotation Processor",
+      "scope" : "optional",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "0b73b5f89add162cbe59f67b3dbbd860"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "fa1259e353a03c0e70c7b8017fbd05fbc738296f"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "34dcf76ac251f41af3198398350e50194d81020329a9aad0658538bbf80c3845"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "46377a58275772473278f737e73b427cebd9f45cf8e0a0a3ec6fe1b375632d83b27988ff7ef53e2b14363dbe7165ac402d6f13aa48fdd230936deeec45c63bff"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "743e2939cfcc28c4d6c7464cdf045c270c53259b16826a677044c4a5659d976a292077bfe41d73d39d4be2894806be21"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "eb06b970a7b4d97aa61ee1f5bb378f25299c95814564c996e15eb0682f2ed678526005cb1b1b005d5aaa381c91c6c7d5"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "a1c8f856d3d97cb7ce5330c7a5da63ac07f60c4df2113a273a002c56aee85179"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "8e27be316105010072643ec0054944044d88186631dd02aa197e63057332948e2e6087fe2d484474186496bdd007766aaa64309c10af421e002f90f738823c3d"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar",
+      "group" : "org.projectlombok",
+      "name" : "lombok",
+      "version" : "1.18.46",
+      "description" : "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "e02f419a66b86c594ffcafc862778723"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "a5cfe99fdf320e84955ef653f2ce1bf789d11385"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "01f7b1a015e33e2b62d5f5f37053306357ab1415fd181fcba7794f5d198c1126"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "c143d203a3d746d37ba2860462d147d8919f0b0f32db4b6372cb223b90fdc008d54beb16337260c447aee04fd9fec9201a8fab1ba9a7b865ee7e16b49f637f02"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "5ccfac45864340526b2d76795afbd74d1b207b7ea10ec33a1c913de6d60de8a982fcd506f18045d26d3de0ef104d3a8f"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "689c606b90feb4d538c4ff1d43ecefe55c4759f243f689ef576e98b0d8e1aa71ff49afe6acc1c8c617cec1d1b028d8c5"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "c8d01235e239fbe262a2cab8a6a580a87b9dcb25905024ee3551f3c9a7d832ea"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "a7b012460dd59ee87ff08b6fffbaf50425659bcfc370580a9713f764e6e6a74a1a7b2d150e246337cf01655cf25a224305157dde6c71e92b07298330a4f672af"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://projectlombok.org"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/projectlombok/lombok/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "http://github.com/projectlombok/lombok"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/com.power4j.fist3/fist-sde-extra@3.16.0-SNAPSHOT?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+        "pkg:maven/com.power4j.fist3/fist-sde-core@3.16.0-SNAPSHOT?type=jar",
+        "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86?type=jar",
+        "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/com.power4j.fist3/fist-sde-core@3.16.0-SNAPSHOT?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.4?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.21.4?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.4?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.21.4?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.bouncycastle/bcprov-jdk18on@1.86?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}

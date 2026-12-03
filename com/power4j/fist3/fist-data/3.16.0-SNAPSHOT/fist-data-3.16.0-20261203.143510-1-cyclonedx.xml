@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom serialNumber="urn:uuid:a09dfa06-687e-3481-b49d-84329ffc1946" version="1" xmlns="http://cyclonedx.org/schema/bom/1.6">
+  <metadata>
+    <timestamp>2026-12-03T14:35:50Z</timestamp>
+    <lifecycles>
+      <lifecycle>
+        <phase>build</phase>
+      </lifecycle>
+    </lifecycles>
+    <tools>
+      <components>
+        <component type="library">
+          <author>OWASP Foundation</author>
+          <group>org.cyclonedx</group>
+          <name>cyclonedx-maven-plugin</name>
+          <version>2.9.3</version>
+          <description>CycloneDX Maven plugin</description>
+          <hashes>
+            <hash alg="MD5">e7c87ab327b65b23c681fc9dc8bb620b</hash>
+            <hash alg="SHA-1">fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260</hash>
+            <hash alg="SHA-256">c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293</hash>
+            <hash alg="SHA-512">ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb</hash>
+            <hash alg="SHA-384">3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003</hash>
+            <hash alg="SHA3-384">470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9</hash>
+            <hash alg="SHA3-256">900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c</hash>
+            <hash alg="SHA3-512">5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876</hash>
+          </hashes>
+        </component>
+      </components>
+    </tools>
+    <component type="library" bom-ref="pkg:maven/com.power4j.fist3/fist-data@3.16.0-SNAPSHOT?type=pom">
+      <group>com.power4j.fist3</group>
+      <name>fist-data</name>
+      <version>3.16.0-SNAPSHOT</version>
+      <description>Fist Kit Build</description>
+      <licenses>
+        <license>
+          <name>GNU LESSER GENERAL PUBLIC LICENSE</name>
+          <url>https://www.gnu.org/licenses/lgpl-3.0.txt</url>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.power4j.fist3/fist-data@3.16.0-SNAPSHOT?type=pom</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/power4j/fckit-v3/fist-kit-dependencies/fist-kit-build/fist-kit-app/fist-data</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-app/fist-data</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <properties>
+      <property name="maven.goal">makeBom</property>
+      <property name="maven.scopes">compile,provided,runtime</property>
+    </properties>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar">
+      <publisher>VMware, Inc.</publisher>
+      <group>org.springframework.boot</group>
+      <name>spring-boot-configuration-processor</name>
+      <version>3.5.16</version>
+      <description>Spring Boot Configuration Annotation Processor</description>
+      <scope>optional</scope>
+      <hashes>
+        <hash alg="MD5">0b73b5f89add162cbe59f67b3dbbd860</hash>
+        <hash alg="SHA-1">fa1259e353a03c0e70c7b8017fbd05fbc738296f</hash>
+        <hash alg="SHA-256">34dcf76ac251f41af3198398350e50194d81020329a9aad0658538bbf80c3845</hash>
+        <hash alg="SHA-512">46377a58275772473278f737e73b427cebd9f45cf8e0a0a3ec6fe1b375632d83b27988ff7ef53e2b14363dbe7165ac402d6f13aa48fdd230936deeec45c63bff</hash>
+        <hash alg="SHA-384">743e2939cfcc28c4d6c7464cdf045c270c53259b16826a677044c4a5659d976a292077bfe41d73d39d4be2894806be21</hash>
+        <hash alg="SHA3-384">eb06b970a7b4d97aa61ee1f5bb378f25299c95814564c996e15eb0682f2ed678526005cb1b1b005d5aaa381c91c6c7d5</hash>
+        <hash alg="SHA3-256">a1c8f856d3d97cb7ce5330c7a5da63ac07f60c4df2113a273a002c56aee85179</hash>
+        <hash alg="SHA3-512">8e27be316105010072643ec0054944044d88186631dd02aa197e63057332948e2e6087fe2d484474186496bdd007766aaa64309c10af421e002f90f738823c3d</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://spring.io/projects/spring-boot</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/spring-projects/spring-boot/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/spring-projects/spring-boot</url>
+        </reference>
+      </externalReferences>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.projectlombok/lombok@1.18.46?type=jar">
+      <group>org.projectlombok</group>
+      <name>lombok</name>
+      <version>1.18.46</version>
+      <description>Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="MD5">e02f419a66b86c594ffcafc862778723</hash>
+        <hash alg="SHA-1">a5cfe99fdf320e84955ef653f2ce1bf789d11385</hash>
+        <hash alg="SHA-256">01f7b1a015e33e2b62d5f5f37053306357ab1415fd181fcba7794f5d198c1126</hash>
+        <hash alg="SHA-512">c143d203a3d746d37ba2860462d147d8919f0b0f32db4b6372cb223b90fdc008d54beb16337260c447aee04fd9fec9201a8fab1ba9a7b865ee7e16b49f637f02</hash>
+        <hash alg="SHA-384">5ccfac45864340526b2d76795afbd74d1b207b7ea10ec33a1c913de6d60de8a982fcd506f18045d26d3de0ef104d3a8f</hash>
+        <hash alg="SHA3-384">689c606b90feb4d538c4ff1d43ecefe55c4759f243f689ef576e98b0d8e1aa71ff49afe6acc1c8c617cec1d1b028d8c5</hash>
+        <hash alg="SHA3-256">c8d01235e239fbe262a2cab8a6a580a87b9dcb25905024ee3551f3c9a7d832ea</hash>
+        <hash alg="SHA3-512">a7b012460dd59ee87ff08b6fffbaf50425659bcfc370580a9713f764e6e6a74a1a7b2d150e246337cf01655cf25a224305157dde6c71e92b07298330a4f672af</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.projectlombok/lombok@1.18.46?type=jar</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://projectlombok.org</url>
+        </reference>
+        <reference type="issue-tracker">
+          <url>https://github.com/projectlombok/lombok/issues</url>
+        </reference>
+        <reference type="vcs">
+          <url>http://github.com/projectlombok/lombok</url>
+        </reference>
+      </externalReferences>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:maven/com.power4j.fist3/fist-data@3.16.0-SNAPSHOT?type=pom">
+      <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar"/>
+      <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.46?type=jar"/>
+    </dependency>
+    <dependency ref="pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar"/>
+    <dependency ref="pkg:maven/org.projectlombok/lombok@1.18.46?type=jar"/>
+  </dependencies>
+</bom>

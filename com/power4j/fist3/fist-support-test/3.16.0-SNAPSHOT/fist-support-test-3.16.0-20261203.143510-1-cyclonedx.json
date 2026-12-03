@@ -1,0 +1,1976 @@
+{
+  "bomFormat" : "CycloneDX",
+  "specVersion" : "1.6",
+  "serialNumber" : "urn:uuid:60958116-7b66-3e87-826d-227248ecba20",
+  "version" : 1,
+  "metadata" : {
+    "timestamp" : "2026-12-03T14:35:18Z",
+    "lifecycles" : [
+      {
+        "phase" : "build"
+      }
+    ],
+    "tools" : {
+      "components" : [
+        {
+          "type" : "library",
+          "author" : "OWASP Foundation",
+          "group" : "org.cyclonedx",
+          "name" : "cyclonedx-maven-plugin",
+          "version" : "2.9.3",
+          "description" : "CycloneDX Maven plugin",
+          "hashes" : [
+            {
+              "alg" : "MD5",
+              "content" : "e7c87ab327b65b23c681fc9dc8bb620b"
+            },
+            {
+              "alg" : "SHA-1",
+              "content" : "fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260"
+            },
+            {
+              "alg" : "SHA-256",
+              "content" : "c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293"
+            },
+            {
+              "alg" : "SHA-512",
+              "content" : "ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb"
+            },
+            {
+              "alg" : "SHA-384",
+              "content" : "3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003"
+            },
+            {
+              "alg" : "SHA3-384",
+              "content" : "470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9"
+            },
+            {
+              "alg" : "SHA3-256",
+              "content" : "900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c"
+            },
+            {
+              "alg" : "SHA3-512",
+              "content" : "5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876"
+            }
+          ]
+        }
+      ]
+    },
+    "component" : {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.power4j.fist3/fist-support-test@3.16.0-SNAPSHOT?type=jar",
+      "group" : "com.power4j.fist3",
+      "name" : "fist-support-test",
+      "version" : "3.16.0-SNAPSHOT",
+      "description" : "Test support",
+      "licenses" : [
+        {
+          "license" : {
+            "name" : "GNU LESSER GENERAL PUBLIC LICENSE",
+            "url" : "https://www.gnu.org/licenses/lgpl-3.0.txt"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.power4j.fist3/fist-support-test@3.16.0-SNAPSHOT?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/power4j/fckit-v3/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-support-test"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/power4j/fckit/fist-kit-dependencies/fist-kit-build/fist-kit-infra/fist-support-test"
+        }
+      ]
+    },
+    "properties" : [
+      {
+        "name" : "maven.goal",
+        "value" : "makeBom"
+      },
+      {
+        "name" : "maven.scopes",
+        "value" : "compile,provided,runtime"
+      }
+    ]
+  },
+  "components" : [
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.tools4j/groovy-tables@1.6?type=jar",
+      "group" : "org.tools4j",
+      "name" : "groovy-tables",
+      "version" : "1.6",
+      "description" : "A groovy API which allows you to create lists of objects using a table like grammar.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "eb759ac0ae62aa1eb98785b3a638eccf"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "cffe382d6d3692e0c8a91a61ca854574e0457025"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "c4675398d3c5581987f11263e352afeece44dc680cffff8dc7430706748cb65e"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "ff7ced564f6039d36425f0f20feacf573568413efeec02db88a52a750875b7824218baa1bbede286cda182daf28cf73a70d1624b0035a327a96084724e01097e"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "2dce7490b2cbf44a1c2c73b8d508f712b59106ecaa375c8ac488077a23c249e925f5373780edb30ca75b80687c740ba1"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "1fac2e814182f26a609265b635dae617e6ae7947252bdc4191012bbda0919c5d9377e5fd626ddc92c04a598edecd4d6b"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f8082b907740df5416cc17bf3a916ae1489e347f3803a778c9d23bc8c9dcbc71"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "ea8633514f9bcca886d2ce743f2b6ebca4be03272d3ba883cf3b84a9b39ed948c04bbf60d2e3a3de832ac81928f2207730cbdee4a92860fb08e67bd250a79da7"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.tools4j/groovy-tables@1.6?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/tools4j/groovy-tables"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/tools4j/groovy-tables"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.spockframework/spock-spring@2.4-groovy-5.0?type=jar",
+      "group" : "org.spockframework",
+      "name" : "spock-spring",
+      "version" : "2.4-groovy-5.0",
+      "description" : "Spock's Spring Module makes it possible to use Spring's TestContext framework together with Spock. Supports Spring 2.5.x, 3.x, and 4.x.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "58338ca032e07141068c9094c879ee5d"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "bfc808279932b9682ad02448b23dae698cdf3922"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "fef5e6026610f5afd4413140aed1ee0a2d1c254b8dbfa8ab73cb69ef7676a686"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "c7d32dbfe8f308e5aa1162b57526a9e96858f323a73a9aca795948006ba3f96472ca7fcc05e0837f7c049ba30d9ba3cb5705a0e879b25bc8190090b4ba24c904"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "579946721cd4d273e02fcf4f959b50849a767b964f9865b042e622bedc8e836ee38d48dc1db1100a9d65d3a3019cb4ce"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "b9c7e83a2d8115e55ef77ab1fdf66863a5f09493314877328f525eb065792bb456797b566870c0ea730dfd61083a849a"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "1b7c3f0de6a39319756077eb9485ae1ff362c0163dad9ce3f442456902d01820"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "c1c92d27ec7f9501d7fe571f8f58577ec5372b0e96000f655ae8420c9dd94e8a14108aa8d53b34f84cf2082e0671f0ef183fc14b6a33e2bc5cc4aa9af11abba0"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.spockframework/spock-spring@2.4-groovy-5.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://spockframework.org"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/spockframework/spock"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.spockframework/spock-core@2.4-groovy-5.0?type=jar",
+      "group" : "org.spockframework",
+      "name" : "spock-core",
+      "version" : "2.4-groovy-5.0",
+      "description" : "Spock is a testing and specification framework for Java and Groovy applications. What makes it stand out from the crowd is its beautiful and highly expressive specification language. Thanks to its JUnit runner, Spock is compatible with most IDEs, build tools, and continuous integration servers. Spock is inspired from JUnit, jMock, RSpec, Groovy, Scala, Vulcans, and other fascinating life forms.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "e5be4605bac1df8d47dc5632495995c7"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "d6c4b3a7b9475a8f0a0602559a005f9153a388d3"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "d3cfc2df3b8da2543feae65df5814fd5b79c82aabdbc72e223471d4d110fcac2"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "46e144a93e1e43b9b5587b75c0f1cc04343a43b0d604f5b4d1720cd815596af9861126c3686987a7d64f78974e6b2a51526a5cc526e0aa76a94c91202f6d5c2f"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "3e833969fba14e2c19a66a3c951f688e50d346e331f143e63a7eb288898987e3fadba645dcc88c4076670e2a707607bd"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "e90823ecfc0715a379ecc57c1a0a91a7d6d41ddd5aadabeee644bfb03889d4e24986c437cc0984ac2bd1623241779c0a"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "0f343114fe3029cc4242dabf3651f9924ffeb7a4817d9084657d28ae08a524ac"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "9a1875bb6ee9c54e9b74a404b8c44c5c4bc49a65a42d303514e68310bda406786372537fc103e080956c6d09d0df3b5c7c87a9653f1e865da4aaf38d4e82d0af"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.spockframework/spock-core@2.4-groovy-5.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://spockframework.org"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/spockframework/spock"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.junit.platform/junit-platform-engine@1.12.2?type=jar",
+      "group" : "org.junit.platform",
+      "name" : "junit-platform-engine",
+      "version" : "1.12.2",
+      "description" : "Module \"junit-platform-engine\" of JUnit 5.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "a28e43677b7d9519f5e87490356994f8"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "8519ece93f91b8115705d36be2c36d49808935cd"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "cef0efcb5bd2e05e2b808d38bab5c655089c0c3001527376e74cb606a7911ec8"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "e240f0a2ac871683fb327d27cf75e1a3887df1316b7a828ff2a17bd496e4fb48ca44b9d49c8bf1164683f155410fddf623a3beaae61608e4af76342eae484edc"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "ad2d9ff799732f0a42b833121c400c3237f58f9c20e698760d1643cf393f715fff9f5875880456ad6b4a5ce6fc33f9c3"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "f41049424bb8390bdbc6361f5954553b2ce9a1cea543bd44f147ce120c7908803d8fc14614a2118300e6405bf67e9718"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "38e025131be3924ec93088cf52be79b490c95950fb08b55d940ffbc86a3e5635"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "2f50ddc38dfadf86ba174e90465e6d9470c4ceb8310a11bb14c2ad975291fa8b2fdb1dc4357eb5c15d6875d9b515fe08ef710aefc77974813c76fb226d73e7a2"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.junit.platform/junit-platform-engine@1.12.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://junit.org/junit5/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/junit-team/junit5"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/io.leangen.geantyref/geantyref@1.3.16?type=jar",
+      "group" : "io.leangen.geantyref",
+      "name" : "geantyref",
+      "version" : "1.3.16",
+      "description" : "Generic type reflection library with support for AnnotatedType",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "998d22fd4b8e02c0c1c203d9e8214ad5"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "177fe050a1ecc6f121bd3ffa511f2f5ce9099f00"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "7f1d591092d5142b6aaa7cf59f94c4c74d57dbeef03b2f8262949f8f36bac6e3"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "f220e44fe6b61f8dbb61226f832dfb16a09584384540fd48a4dff5c4de9fee060623f85cbead720dfe776aa25105949e70758a9bb1d9db43f63068d8d22164c9"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "cedd458b493eb3f25f1ccdc396cb475ef5e4c9df86787f2bc974265d082c524739feac8f230c236b2d7e059578b0bab8"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "1f9e62a59eee31fcda9f124b22fec40e5b08cc7ac5eb9f8ac8013299417af7feff59b8308a5bfb9101055cb09a8fc140"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "70cd53961112376cc4492e736449a0b46bdad62ee1af4772ae8d1214d997d12d"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "146a39d801b7458fa739d197574e08d7162371c84480349924c102baca94e87da3a0e86c517c36fde3a625d26ea89d4c679e1f0fd8e7c4e18a408ce9f2fa8b02"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/io.leangen.geantyref/geantyref@1.3.16?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/leangen/geantyref"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/leangen/geantyref/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/leangen/geantyref"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.squareup.okhttp3/mockwebserver@4.12.0?type=jar",
+      "group" : "com.squareup.okhttp3",
+      "name" : "mockwebserver",
+      "version" : "4.12.0",
+      "description" : "Square’s meticulous HTTP client for Java and Kotlin.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "6b32971dd9faa898f64f9e431407584d"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "3bc54cc5c87cd632031d0881f3c313d3799a1476"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "6784673687f4ac8f21679b9d4bc7cdb46e1a1ce1be9d3133b36bede59a741561"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "7c93a4e52f816e1a29523068778d90a1080fdc94a0b143f21e6dbe070d7e98330ac45679e6ec3609489c2880c607442e65fa792e6b92b3832b76717126b9955e"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "455bbde5e110371e9a74109b55cf8a9f35867793cc0c0c5ff977b1b411461387e857986c5c12d3036b50607688b57110"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "10c1e413d80293be21ebe440a72541142e980b17d4702628898708f86ac6de7a9c3d797bdf81d464d406022397017b92"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "671b63b9cdf3d348085ce0463f5336d5a5bee22ad8f54ca10c0b94ddd0254e92"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "ce37e017b8239aef3e897c6628036c4c3df34d2160ddeb7dc4a340b26d5e5dbd9c6d21b5908e6c8f9a8bb9b6d251e4ac585aac837857376ef880adc400431656"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.squareup.okhttp3/mockwebserver@4.12.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://square.github.io/okhttp/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/square/okhttp"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.squareup.okhttp3/okhttp@4.12.0?type=jar",
+      "group" : "com.squareup.okhttp3",
+      "name" : "okhttp",
+      "version" : "4.12.0",
+      "description" : "Square’s meticulous HTTP client for Java and Kotlin.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "6acba053af88fed87e710c6c29911d7c"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "2f4525d4a200e97e1b87449c2cd9bd2e25b7e8cd"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "da63f77c1cae377b40f6fd00cfbbe8177e760e4e622ae2c66860fffd3bbbdf605c8e8e415762e9263445b2289ee834100237c63949f2e01c30b6704315dd8f7b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "0a8fbe4104c511169232caa90bc52b8a842b6b4cfba525b1c749ca25ede252992c1a3b6c0b6b43143949bc1f1eea742e"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "f41dde0de63dba9c941083a9e9f9681e5e497149cae49988b1a5b36fe2263d351035ee378e06975b5f3145b91393cd75"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "736a6abc2a2128ddcabcf46c9ba70e4656c2bedaeadbe8f9f76bb807db657b05"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "b2a39d9dff52994e78774d628228f7b3959d6070db2b535c70a90de70a7a716ed011d4dc210886314c1ebad8478b2460c652a2bf68094dba30d3593a1a750c75"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.squareup.okhttp3/okhttp@4.12.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://square.github.io/okhttp/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/square/okhttp"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.squareup.okio/okio@3.6.0?type=jar",
+      "group" : "com.squareup.okio",
+      "name" : "okio",
+      "version" : "3.6.0",
+      "description" : "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "990f7b25bbd4fee8787ffabf89aa229f"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "8bf9683c80762d7dd47db12b68e99abea2a7ae05"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "8e63292e5c53bb93c4a6b0c213e79f15990fed250c1340f1c343880e1c9c39b5"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "1c3e2933a386af47266229824744245799a9f77f7f3d3bb44428eb81f02d5df6993e864c8fa794caf08a98fd81a89d5d670037226345a570905d8229c1e55c3b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "e4ec9777dd2370075b21251db31a9e0562ef1ac142f7a9b114e7ff441995da9650014d59a53515255c5ae46397cb83ed"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "79ae75c700d8f9d79f06a3a1b5a6c7b761169135342a41522ee531b6251a10bca60659af6bc41a23661f0538f9e5c1ea"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "525741a53ff92457979461c8ccb7e1ec4cf4b8adf48dab201c5975cb8911c14f"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "95759b086a3a2df1d90c3765fa297e859744de03e0877f515a360af8a33164c76b81c88a6c9cad01766aece61c50148a815ca21d341d9bdc021e3e0058af1a72"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.squareup.okio/okio@3.6.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/square/okio/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/square/okio/"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/com.squareup.okio/okio-jvm@3.6.0?type=jar",
+      "group" : "com.squareup.okio",
+      "name" : "okio-jvm",
+      "version" : "3.6.0",
+      "description" : "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "26370180ff99a7e8a12dcaac2a70cc6e"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "5600569133b7bdefe1daf9ec7f4abeb6d13e1786"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "a592e93651fb5e335212bb25c1cf474c1b1076eda68d53cbdc82c383cbdd60114a62b698ca92a3b4b5e416d637a70f2ddabbf8a05551c62d59a240c3e3c3d2c6"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "825856eb690645dbaaa02a6047ebbfe2b2c0a9191d37c177b216160bd89286e98695fc91cd75a9b6ac7e8d1f3a106ff6"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "07c656a88258ed39d50941355e955dfaa74dad3f128ff48e8c2654a53607e940ca3f3383f4f97f1b9e91670734ff1424"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "95baa62978b92951e1921749529688efa24d0a329843427fe822cc4e90399483"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "f2fca794345a93448b2c770c2525586b661447acbac32142fba0152320c164b5cd27d2d6a478e72e72c54ff4e0e93eaa729529b6f5aefa7e6d7b732d0d9532b7"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/com.squareup.okio/okio-jvm@3.6.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/square/okio/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/square/okio/"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.9.25?type=jar",
+      "group" : "org.jetbrains.kotlin",
+      "name" : "kotlin-stdlib-common",
+      "version" : "1.9.25",
+      "description" : "Kotlin Common Standard Library (legacy, use kotlin-stdlib instead)",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "4af413a0dcfd78656848746e324dd826"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "8c6b97a73550bb942dfad2325907ccfea9dea68e"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "8202e7f032c8dc6698d00c62867701546a7c12c4731ebddfb8eec0788e2eeee4"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "7440996feb5af36e9353064a30f7f8a2258cb93e151be1c29325267779b54cefa6b9d98ac04a452c23055d7a5ae81c4f1647d72c5e45714194f19b80a414f3f6"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "8b1f7594ed19879b5b775a4d94f5cdd27528655a99c9ed46a2d19a71c2e74d696bd22286611397146ed2f3ca6345e83e"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "260deddf3d28dc4fa6457de98d4cd54c8f6ae4b14d9a7c9eafc5200519701fcdc7eff90fe7b631063edb43bab9583c40"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "04d4ff9e601b5a2b047a1b0bf748ea50caa4c4811598af665e936451b6e4372a"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "94aa3cd83f96fef2e02dc4af20de4b22318ca59a6334b2db00accf1d383800ee720961b8b7b0bf90bdc2b445a794a8c85a35ccd2deb1e95d7e03a4a26137e84a"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.9.25?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://kotlinlang.org/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/JetBrains/kotlin"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/junit/junit@4.13.2?type=jar",
+      "publisher" : "JUnit",
+      "group" : "junit",
+      "name" : "junit",
+      "version" : "4.13.2",
+      "description" : "JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "d98a9a02a99a9acd22d7653cbcc1f31f"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "a31b9950f929a7e5a600d89787ef40e42a8a8e2392e210d0c0f45b3572937670a18a524f1815508cd1152cd1eaa7275cb7430ba45c053be365c83c231bccd3f0"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "9f85c56a77c699eb87630b9e8224068a34c296bcd9aadb52248dd4665036f5bf1048fe75e5cb590b59e7855ca716acae"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "590cfd9396424583879ca8ad732870406bab18325ac72fb2bbe188b9611278d6341700badf7cfc32525b8ff42900c905"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "a06b3fd2fd1d9f4306b58125484e3605a395afe5ffe2c801e43ae462f366a430"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "a6d25ce3c14f9065f06dfd0e68e1dad5c03bd5de0a302c44ca4733d2cb87ec1bc6f0abd36d65aeee8caf328b6881432c4b682fa4b4b1fa931c3c950de5129fb2"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-1.0",
+            "url" : "http://www.eclipse.org/legal/epl-v10.html"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/junit/junit@4.13.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://junit.org"
+        },
+        {
+          "type" : "build-system",
+          "url" : "https://github.com/junit-team/junit4/actions"
+        },
+        {
+          "type" : "distribution",
+          "url" : "https://github.com/junit-team/junit4/wiki/Download-and-Install"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/junit-team/junit4/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/junit-team/junit4"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.hamcrest/hamcrest-core@3.0?type=jar",
+      "group" : "org.hamcrest",
+      "name" : "hamcrest-core",
+      "version" : "3.0",
+      "description" : "Core Hamcrest API - deprecated, please use \"hamcrest\" instead",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "622d37a84ac87b732cb512de0f288c2e"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "254f69f4b0ca22198acfc19fcdd5f96140431c3e"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "b78a3a81692f421cc01fc17ded9a45e9fb6f3949c712f8ec4d01da6b8c06bc6e"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "da4fe935a24bd7632c1cd0b0dce8ef08b52a0df67a977a96823e9c2a8147fe02350ec8f2678f4edb0b170aeb9dd7002872686f7965675babe15534d28442dd4b"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "d3691f306575762ef97a8321b2fdcfdb64e96a377278a32a128495480df7c06f9903240f4e6b02a202bd171d5c2f1c7a"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "11cb06bf51ddfb6e3937a823ba916a582fabe21ff502bb71353ae8acb31f0e34b35c48ef68081a6775815a692562f042"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "722ef291cdda4a9ff5917401a611fb80507e1461409de74dd77007b00ca259e5"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "3153b0c3cc0a5212ea32e9ca10b81c84f8f222c03adacae2eeb25c34c80da3b6d10118b7b186dd758f97bfece6a77bcebbf16a05eae1600b416897aea2cd1c53"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-3-Clause",
+            "url" : "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.hamcrest/hamcrest-core@3.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://hamcrest.org/JavaHamcrest/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/hamcrest/JavaHamcrest"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk8@1.9.25?type=jar",
+      "group" : "org.jetbrains.kotlin",
+      "name" : "kotlin-stdlib-jdk8",
+      "version" : "1.9.25",
+      "description" : "Kotlin Standard Library JDK 8 extension",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "34513d27003b6befef92733e27ca2485"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "20d44e880a284f7b5cd99dd69450b403073f49b2"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "f94fdf78390ce9be30383bf039c5a935caea33b11f037fc7f86bbcee19287e5a"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "98b2213f68ee16cafdaca3f1caee97f71f6f16cade689840aec52ad833737381fe8483105990eed06623d6a96b32b024c472597670e167f112fb130e600d4bf8"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "87371bc178898dfb3df16bffed44fe098a385d53b6d2436ad0ba43d4809cac96414aef5d23ae2fd8b6ad59c2e31b83a1"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "cbcf7ae5b6e8f78f9dc9a07806d72216839f181240bd711e8634b2b20fb5ea982becb6b73ace3c69c8d2952f4176b41d"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f9ea65a93943cb98c1e74bbbd34288b6d2ffb899568e34865179de2b722804c9"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "6ceca30a23ec00d814a5050009ad6747e646f194c74111bb7c2042e1ebd3dc089673fdf303861a43c4c89e62c5f8fde927953fa2f4a2fa711c4e9837c1a96883"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk8@1.9.25?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://kotlinlang.org/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/JetBrains/kotlin"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.25?type=jar",
+      "group" : "org.jetbrains.kotlin",
+      "name" : "kotlin-stdlib",
+      "version" : "1.9.25",
+      "description" : "Kotlin Standard Library",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "33aff849edc75a29bfcfe2b47258b3de"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "f700a2f2b8f0d6d0fde48f56d894dc722fb029d7"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "f9cdcdbff1f5de85380ae526977e683726c2aa42db1ed6e6e50ae89e496e95fd"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "453d9eb016259dc4582c206687ab9463b569680e89337df80d1a8bd08c3ea73b50ea84eec23afea76cc060b998b450f00d506b92d724f60c721a81b2189c6c33"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "741f1089335d6be517b37c316bbd5ad822ab03150357972c7cf95b7bae22b295803faea7a2c5fd6c1e90d682c821115b"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "56aac846ad829fb124b5c54c9c9ece9553b28107d3f3fad0aefbd56a660948a3815c1e2ce2bb338ecd928afc861c6c71"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "8c4b7a8332528cc9ae0ea9f5d161522a091f4ceb3beafe1f1846ee02572baa35"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "4c6d0dfd389e334d73c2385ebb9ea392f861bb143acf916af68a6a6b0eda3485dd41a1eb658551e358d406c30a7ffa50d2c8a10a64a76417099eb21bafe18e6b"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.25?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://kotlinlang.org/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/JetBrains/kotlin"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jetbrains/annotations@13.0?type=jar",
+      "group" : "org.jetbrains",
+      "name" : "annotations",
+      "version" : "13.0",
+      "description" : "A set of annotations used for code inspection support and code documentation.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "f4fb462172517b46b6cd90003508515a"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "919f0dfe192fb4e063e7dacadee7f8bb9a2672a9"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "5622d0ffe410e7272e2bb9fae1006caedeb86d0c62d2d9f3929a3b3cdcdef1963218fcf0cede82e95ef9f4da3ed4a173fa055ee6e4038886376181e0423e02ff"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "6bcde3a6e471d416522e6288474bc4f9115e2e8abf8ce5d300829bee4aa98dff73be7d8c6f0607f3d6d423c7f5abbf90"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "f4d5a5d5a76b24c4751c8c52f2879b097d2430c3571c59b4630e8c871c9bdb08e24e803a14c24fc8d3378417f29b7244"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "b4a80ea81c4bc7e364e07981465f547e8ed83031806eaf3b97dfb38f894f5b6f"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "15b23bce818b4399b334dd632eb85de5a1b70c47fb9260561e70b1f726211c83bddbc957f3b4c32a1d8c687f9bc6c38d0a638c731cb5daf5b619aa725d6050c2"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jetbrains/annotations@13.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://www.jetbrains.org"
+        },
+        {
+          "type" : "distribution-intake",
+          "url" : "http://oss.sonatype.org/service/local/staging/deploy/maven2/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/JetBrains/intellij-community"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk7@1.9.25?type=jar",
+      "group" : "org.jetbrains.kotlin",
+      "name" : "kotlin-stdlib-jdk7",
+      "version" : "1.9.25",
+      "description" : "Kotlin Standard Library JDK 7 extension",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "00b574c013f45be45599d071dbd818f4"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "1c166692314a2639e5edfed0d23ed7eee4a5c7a5"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "fb5373dd761b4e93e3f538c5e853bba38a71143a181536e8f193ed6e4eddb3b8"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "3d529f26e14735d7dba2ad126d7cf2e92904daf7e71610563acb6bb13a58fe89437b4ea1f2f1a0f1abd985333709198e257540b08b1509293b5c75d19e001957"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "de4e79aa327c38bb12be59cf5437612823a2d450b4f698623bd3729efc65391a3a676e0e456198fcd436e5cb8a41f3b2"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "9491aa784d899e9d12c0756d0c6f8191199d6749ec7a390566e18c78c4538800624aee51fa8dbf5d2a1f9cd1568deded"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "b3243e23996177a8b854642a3f1fdb4c00f235ad7724145fd66081fe6c9f99f7"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "b0d110ee0a23e6cbcb7e34d5bdffd1c8e5b84fbfd93fa7f6f58058dec8bbda946dac030d14b35250e10dc9f61b91045eb8bff32d37cb611a74ba5985d7072899"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk7@1.9.25?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://kotlinlang.org/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/JetBrains/kotlin"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.junit-pioneer/junit-pioneer@2.3.0?type=jar",
+      "group" : "org.junit-pioneer",
+      "name" : "junit-pioneer",
+      "version" : "2.3.0",
+      "description" : "JUnit 5 Extension Pack",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "d863aa8d5d6346fe6b7beaaf8576450f"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "633481f279d44d01bb50ef12776f1f1a534a2c4f"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "8b09db32c8cf5b2112a00262411ccd4ef6ca3bae695a0015ecad4def23dea9fd"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "72e123ce7291cf0227e915fb075908adafcbb214b91c7865adde84a6624d7da25fc86b5f7401900377a72aa35b5a7525c63a62d0b4c14bcddb6dec1e3ebf3b72"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "36fb5cb0117c737828a318ddba8001d722ac09b196f7ac192ba138c9ec124b7df1d4503ceadfcaae6a44fb86fd274017"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "2614e818e3e9a7db206478ad222f0b861016736288afe533379cb0fd8df89588c74076936761c93c61ccecd16aa9ec17"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "147f4d9d84f22ae8c67e170384ae84fe1cac53be644d1abde53d586c83f11cc3"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "633aa3f80777ed71c179c0e43e7350a3a5ad631d3c2ff276e3c63fec35c9ae8a3e71f03a44f440062bc9534dda45e3272c14bf5968cc53632978d0e0b22d809e"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.junit-pioneer/junit-pioneer@2.3.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://junit-pioneer.org/"
+        },
+        {
+          "type" : "build-system",
+          "url" : "https://github.com/junit-pioneer/junit-pioneer/actions"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/junit-pioneer/junit-pioneer/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/junit-pioneer/junit-pioneer.git"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.12.2?type=jar",
+      "group" : "org.junit.jupiter",
+      "name" : "junit-jupiter-api",
+      "version" : "5.12.2",
+      "description" : "Module \"junit-jupiter-api\" of JUnit 5.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "402d4a6ff77b83558384ff3c31d6cb7b"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "6de3a3256c5d90f4a439edcb6c2e8dc5180907b0"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "0b9ca728e4bcd9adc57f29deb9556ff9ed5e08b4e8843b875aba4e4e3e04f092"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "cfc017675fd2fb8b54974845fd1d68e2c42534e59a03dde5b0f58ef4e77b22c0793d66f1a4446467caf6b7ce6ad533636ede078507ecbcedfa78ad8d8a831993"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "d1267b37c376220ad737050cd876b39afa67e1b8b0df76e7910f47c5048252862850050b30d02b19de14da439c4a73a4"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "8e2859cfd02636d9b7fa481e5c47cb7f3d1bb366cedd262e6272daa4abacf558e9631fcc6e81760b220aeffc9ff28324"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "1ed6834b1cc2f94336b3d76e53b22a86ab91014ca4355b372b8b4105659eff87"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "1fd59cc374c4f5e9f37b24b392b2ccba4a8f7acf8dfb2a233cc29a3cd185eeed28fbff430979e04b54ceea89424da9c01273b7b06c00f34db0f003121c453a9e"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.12.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://junit.org/junit5/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/junit-team/junit5"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "group" : "org.opentest4j",
+      "name" : "opentest4j",
+      "version" : "1.3.0",
+      "description" : "Open Test Alliance for the JVM",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "03c404f727531f3fd3b4c73997899327"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "78fc698a7871bb50305e3657893c10500595f043348d875f57bc39ca4a6a51eda3967b7c8c8a7ec3e8f85f2171bca4aa98823e912e416e87e81c6ba5b70a37c3"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "10398b6998c9202a0731e2e19ae1c3f9d8a83582c2663fe7bdda15794ee6fa816727dbd8f7c7164bd5395ee1cfe7c97e"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "3abe706fd78509c25a402c7bbf6f9ddf71ffb5b35054864ba0fdf7902207115f888a0ba728fd71d2e87a9360d2498121"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "d961907a1bfa1dcda329dca494ffbc251b31fabcaca5ab7095661a8ce3c1d654"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "0ad661617bcac51bcd26f7ad4611c69b1fd9811b50dbf734e041a3243ab1f845e7796620e8a7c40c4a2df3946864598b1251396c7d9bd813203d82710788cce0"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/ota4j-team/opentest4j"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/ota4j-team/opentest4j"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.junit.platform/junit-platform-commons@1.12.2?type=jar",
+      "group" : "org.junit.platform",
+      "name" : "junit-platform-commons",
+      "version" : "1.12.2",
+      "description" : "Module \"junit-platform-commons\" of JUnit 5.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "ee5021f0b2cc09d82fdf4d4c9075cd4e"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "b89e88a89ee009937374a4c96912e007b34c8e35"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "e683a01e85dfabea520c056ac6015a6162756e602ec653c0da85e233f0afbc18"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "633fc69494adde3750ae5003097bbeea1b7d4b68a079f11dac53733ce00eb7e00d1cd5276879ce88a5b1e6889f100b07b422c1f9e575485e86c3cccc8b06dbfa"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "638caf5e426b79edb65703b3c992510b418666bcaca1883b695df77d3f2ced4e730a8d14f7cba42f31651eb9a9a5bec5"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "fa5ae501edb1521ec2ba7953a6a28ab242114b7e83bfd1f340250d9d1710073c94abb04c89be12f56078162237144b1d"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "f2686ea2425a14b3d8c41058bdd5895c4d0408624f4e270fa9314dbc4e34460b"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "235c504dccc54400d90482e99148ae5016088c41e41d8cde396c7ceaf69a5232ebaf4b4c9c58a0dd6503681a419b3dd9770525ad32ee57da8fc01164a27eec62"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.junit.platform/junit-platform-commons@1.12.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://junit.org/junit5/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/junit-team/junit5"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "group" : "org.apiguardian",
+      "name" : "apiguardian-api",
+      "version" : "1.1.2",
+      "description" : "@API Guardian",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "8c7de3f82037fa4a2e8be2a2f13092af"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "d7ccd0e7019f1a997de39d66dc0ad4efe150428fdd7f4c743c93884f1602a3e90135ad34baea96d5b6d925ad6c0c8487c8e78304f0a089a12383d4a62e2c9a61"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "5ae11cfedcee7da43a506a67946ddc8a7a2622284a924ba78f74541e9a22db6868a15f5d84edb91a541e38afded734ea"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "c146116b3dfd969200b2ce52d96b92dd02d6f5a45a86e7e85edf35600ddbc2f3c6e8a1ad7e2db4dcd2c398c09fad0927"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "b4b436d7f615fc0b820204e69f83c517d1c1ccc5f6b99e459209ede4482268de"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "7b95b7ac68a6891b8901b5507acd2c24a0c1e20effa63cd513764f513eab4eb55f8de5178edbe0a400c11f3a18d3f56243569d6d663100f06dd98288504c09c5"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://github.com/apiguardian-team/apiguardian"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/apiguardian-team/apiguardian"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.12.2?type=jar",
+      "group" : "org.junit.jupiter",
+      "name" : "junit-jupiter-params",
+      "version" : "5.12.2",
+      "description" : "Module \"junit-jupiter-params\" of JUnit 5.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "9a48afce7bd438cfd5ee5d8c39454ad8"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "ff1434a66d1fb84c2c709cde2e2d56d5c8f4fad3"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "b219ffa949b90a71aa3b6c2b606456b82bca0b2089b7459c8ff461156ff59b0f"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "d2ce4d3bd3d44f0cd8e49aaa6dcfb6a322995a9fc616f733c27290e952adc045897ede39f636392971057d51f14c29e6dc72421b0a78bd026ffbe5d1de191578"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "734edca7640095da30b17d53aec3cce0a00580dd87439e61c7c7cd571d62e24b01b23d5fe5bfa9f614b4082995a91dde"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "a412b0174054273fd642d58b94af01a7c937d822ef253881dad561ea03c84dcaedbf54e476aa6cc8b29d9d219a483255"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "141898d69a3de7285cac2b7702ecf964e57f60c857d6362436bc20a454cf81a1"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "3b98430790cbdc0220b43516ba479e30f2e91a4f41e84981437bb3ed6361b0f3449e006d83d965ffe0c2c20c9a9be096ce7d616e73b6f88a57a40d2f0338387c"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.12.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://junit.org/junit5/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/junit-team/junit5"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.junit.platform/junit-platform-launcher@1.12.2?type=jar",
+      "group" : "org.junit.platform",
+      "name" : "junit-platform-launcher",
+      "version" : "1.12.2",
+      "description" : "Module \"junit-platform-launcher\" of JUnit 5.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "1851004a3ecb36b58a65c270f03ec855"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "79d49ad13017c67a8bf76e10ba5ac8937d811772"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "dccf2c1fa0a977c53ad094ad859bfdddd524d97594b76307ad787de71985757f"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "f2f926a59d2d00c4093625112dfa79e66a6045d3419b510a247bbeb6025d3b3ce03c7d5bb487eb76e4f300f5d85411ba8453d106391d911bf8ce18747b70981f"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "bb84b5e02b65a41d8269baf5fc5be9c7924757936dd96c2e47a2c4cc77b37fce560c94aac165ccaba9382f1fb935df3e"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "495aeb4c02015515249b1e62b35026b8032eb07c2f6ac105be415e3169bfdfd0bc371960ecfebaf88866d0d01ed75431"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "acedb9f5dc938d64667649a8a673df01784395207361a67134c32abaf1801187"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "6633be8c598cc0f3705603b3ed1f6cd07dacd3abab18e77d0e49860ba475b8dbdc0a24b8ab30f46fb7395b292fb472ef53bb3a76c051760aceedada6c5eb1514"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "EPL-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.junit.platform/junit-platform-launcher@1.12.2?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://junit.org/junit5/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/junit-team/junit5"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+      "publisher" : "VMware, Inc.",
+      "group" : "org.springframework.boot",
+      "name" : "spring-boot-configuration-processor",
+      "version" : "3.5.16",
+      "description" : "Spring Boot Configuration Annotation Processor",
+      "scope" : "optional",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "0b73b5f89add162cbe59f67b3dbbd860"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "fa1259e353a03c0e70c7b8017fbd05fbc738296f"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "34dcf76ac251f41af3198398350e50194d81020329a9aad0658538bbf80c3845"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "46377a58275772473278f737e73b427cebd9f45cf8e0a0a3ec6fe1b375632d83b27988ff7ef53e2b14363dbe7165ac402d6f13aa48fdd230936deeec45c63bff"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "743e2939cfcc28c4d6c7464cdf045c270c53259b16826a677044c4a5659d976a292077bfe41d73d39d4be2894806be21"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "eb06b970a7b4d97aa61ee1f5bb378f25299c95814564c996e15eb0682f2ed678526005cb1b1b005d5aaa381c91c6c7d5"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "a1c8f856d3d97cb7ce5330c7a5da63ac07f60c4df2113a273a002c56aee85179"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "8e27be316105010072643ec0054944044d88186631dd02aa197e63057332948e2e6087fe2d484474186496bdd007766aaa64309c10af421e002f90f738823c3d"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://spring.io/projects/spring-boot"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/spring-projects/spring-boot/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/spring-projects/spring-boot"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar",
+      "group" : "org.projectlombok",
+      "name" : "lombok",
+      "version" : "1.18.46",
+      "description" : "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "e02f419a66b86c594ffcafc862778723"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "a5cfe99fdf320e84955ef653f2ce1bf789d11385"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "01f7b1a015e33e2b62d5f5f37053306357ab1415fd181fcba7794f5d198c1126"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "c143d203a3d746d37ba2860462d147d8919f0b0f32db4b6372cb223b90fdc008d54beb16337260c447aee04fd9fec9201a8fab1ba9a7b865ee7e16b49f637f02"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "5ccfac45864340526b2d76795afbd74d1b207b7ea10ec33a1c913de6d60de8a982fcd506f18045d26d3de0ef104d3a8f"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "689c606b90feb4d538c4ff1d43ecefe55c4759f243f689ef576e98b0d8e1aa71ff49afe6acc1c8c617cec1d1b028d8c5"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "c8d01235e239fbe262a2cab8a6a580a87b9dcb25905024ee3551f3c9a7d832ea"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "a7b012460dd59ee87ff08b6fffbaf50425659bcfc370580a9713f764e6e6a74a1a7b2d150e246337cf01655cf25a224305157dde6c71e92b07298330a4f672af"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "MIT"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://projectlombok.org"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://github.com/projectlombok/lombok/issues"
+        },
+        {
+          "type" : "vcs",
+          "url" : "http://github.com/projectlombok/lombok"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+      "group" : "org.hamcrest",
+      "name" : "hamcrest",
+      "version" : "3.0",
+      "description" : "Core API and libraries of hamcrest matcher framework.",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "781023c38b054e9cf1c818c77895e1eb"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "8fd9b78a8e6a6510a078a9e30e9e86a6035cfaf7"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "5d66b6a4a680755cb6ed7cb104fa7835ef644667586ff0737adeb977c39ecdbc"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "c09968882d8467d43576444b3fab868e175f0826e1d6e2015d1efec8934cdd5ffce8f285a7fc072306711ee0645dea92783a97a9e1dd8206e5e1de5de1ea8e7f"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "370f5960e0d1fd7b7729597f9412a388a1fca27a3f097767a11129f6d4487fda27488cc57e5c36eacb476bac12cd93b9"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "129266ff10191f1fd60ee5dd386df52ec10fb8f03a2dd3ec723c4e8455a77934f128b2a560e6a3f3d54a5390527c3d9f"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "750ad10b01940ab4cf06316a16e7ea8ca3f20db603bd844c40edf0b3c0c693b3"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "54da4107c4172ae0602261da2517c13962b8c2fe391348becb87295a831109155d603bec42c411e975fe1fc8b35981f7811dbc7d9dd4a26829902e174f4be307"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "BSD-3-Clause",
+            "url" : "https://opensource.org/licenses/BSD-3-Clause"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "http://hamcrest.org/JavaHamcrest/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/hamcrest/JavaHamcrest"
+        }
+      ]
+    },
+    {
+      "type" : "library",
+      "bom-ref" : "pkg:maven/org.apache.groovy/groovy@4.0.32?type=jar",
+      "publisher" : "Apache Software Foundation",
+      "group" : "org.apache.groovy",
+      "name" : "groovy",
+      "version" : "4.0.32",
+      "description" : "Groovy: A powerful multi-faceted language for the JVM",
+      "scope" : "required",
+      "hashes" : [
+        {
+          "alg" : "MD5",
+          "content" : "719d7e25fc07d542e6605d585257a9dc"
+        },
+        {
+          "alg" : "SHA-1",
+          "content" : "0785028b3acf2d12e3f412f204db5eb844a42671"
+        },
+        {
+          "alg" : "SHA-256",
+          "content" : "d77815c8f31d503bc50129f28892e60b64e339b490f7babf9df70848ce465698"
+        },
+        {
+          "alg" : "SHA-512",
+          "content" : "d0e8896906805684ebb499231f70a672606570f2c5d611ec269961b3069ebe815ca01f467510f879b9cb12e97606add5511eb144043d97de24abf625ce7bb0b8"
+        },
+        {
+          "alg" : "SHA-384",
+          "content" : "c7656eecaf0f749c69dfe6b990b7b42d96783662ccf428dfd810890395c12a064404b3316d739534372b48d24c7253f4"
+        },
+        {
+          "alg" : "SHA3-384",
+          "content" : "44b7c7fc224970faeeaaf9f9b9bf98181e63804bdf94970fdb3639e411fea4aa8aa88c041f41245a5278b1140e2decc7"
+        },
+        {
+          "alg" : "SHA3-256",
+          "content" : "274cf7628730310bcaa3a13fe84711e716de1ca0b45ce8c5c78b11f98b67e811"
+        },
+        {
+          "alg" : "SHA3-512",
+          "content" : "aecc8646faec523408e738dcc9cac978e568f66116d0f1323def4cb6abadb252a63639c3a9f39f9a8276613b1b1b4398973836f5c7783432a92a530abcd9a177"
+        }
+      ],
+      "licenses" : [
+        {
+          "license" : {
+            "id" : "Apache-2.0"
+          }
+        }
+      ],
+      "purl" : "pkg:maven/org.apache.groovy/groovy@4.0.32?type=jar",
+      "externalReferences" : [
+        {
+          "type" : "website",
+          "url" : "https://groovy-lang.org"
+        },
+        {
+          "type" : "issue-tracker",
+          "url" : "https://issues.apache.org/jira/browse/GROOVY"
+        },
+        {
+          "type" : "mailing-list",
+          "url" : "https://mail-archives.apache.org/mod_mbox/groovy-dev/"
+        },
+        {
+          "type" : "vcs",
+          "url" : "https://github.com/apache/groovy.git"
+        }
+      ]
+    }
+  ],
+  "dependencies" : [
+    {
+      "ref" : "pkg:maven/com.power4j.fist3/fist-support-test@3.16.0-SNAPSHOT?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.tools4j/groovy-tables@1.6?type=jar",
+        "pkg:maven/org.spockframework/spock-spring@2.4-groovy-5.0?type=jar",
+        "pkg:maven/com.squareup.okhttp3/mockwebserver@4.12.0?type=jar",
+        "pkg:maven/org.junit-pioneer/junit-pioneer@2.3.0?type=jar",
+        "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+        "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.tools4j/groovy-tables@1.6?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.spockframework/spock-spring@2.4-groovy-5.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.spockframework/spock-core@2.4-groovy-5.0?type=jar",
+        "pkg:maven/org.apache.groovy/groovy@4.0.32?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.spockframework/spock-core@2.4-groovy-5.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.apache.groovy/groovy@4.0.32?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.12.2?type=jar",
+        "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+        "pkg:maven/io.leangen.geantyref/geantyref@1.3.16?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.apache.groovy/groovy@4.0.32?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.junit.platform/junit-platform-engine@1.12.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.12.2?type=jar",
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.junit.platform/junit-platform-commons@1.12.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/io.leangen.geantyref/geantyref@1.3.16?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/com.squareup.okhttp3/mockwebserver@4.12.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.squareup.okhttp3/okhttp@4.12.0?type=jar",
+        "pkg:maven/junit/junit@4.13.2?type=jar",
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk8@1.9.25?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.squareup.okhttp3/okhttp@4.12.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.squareup.okio/okio@3.6.0?type=jar",
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk8@1.9.25?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.squareup.okio/okio@3.6.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/com.squareup.okio/okio-jvm@3.6.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/com.squareup.okio/okio-jvm@3.6.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk8@1.9.25?type=jar",
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.9.25?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk8@1.9.25?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.25?type=jar",
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk7@1.9.25?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.25?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jetbrains/annotations@13.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jetbrains/annotations@13.0?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-jdk7@1.9.25?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib@1.9.25?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.jetbrains.kotlin/kotlin-stdlib-common@1.9.25?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/junit/junit@4.13.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.hamcrest/hamcrest-core@3.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.hamcrest/hamcrest-core@3.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.hamcrest/hamcrest@3.0?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.junit-pioneer/junit-pioneer@2.3.0?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.12.2?type=jar",
+        "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.12.2?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-launcher@1.12.2?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.12.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.opentest4j/opentest4j@1.3.0?type=jar",
+        "pkg:maven/org.junit.platform/junit-platform-commons@1.12.2?type=jar",
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.junit.jupiter/junit-jupiter-params@5.12.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.junit.jupiter/junit-jupiter-api@5.12.2?type=jar",
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.junit.platform/junit-platform-launcher@1.12.2?type=jar",
+      "dependsOn" : [
+        "pkg:maven/org.junit.platform/junit-platform-engine@1.12.2?type=jar",
+        "pkg:maven/org.apiguardian/apiguardian-api@1.1.2?type=jar"
+      ]
+    },
+    {
+      "ref" : "pkg:maven/org.springframework.boot/spring-boot-configuration-processor@3.5.16?type=jar",
+      "dependsOn" : [ ]
+    },
+    {
+      "ref" : "pkg:maven/org.projectlombok/lombok@1.18.46?type=jar",
+      "dependsOn" : [ ]
+    }
+  ]
+}
